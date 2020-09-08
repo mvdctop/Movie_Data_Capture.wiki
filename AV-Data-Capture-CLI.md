@@ -52,11 +52,12 @@ main_mode=1
 1为普通模式，  
 2为整理模式：仅根据女优把电影命名为番号并分类到女优名称的文件夹下
 
+---
+#### 设置成功输出目录和失败输出目录
 ```
 success_output_folder=JAV_outputd
 failed_output_folder=failed
 ```
-设置成功输出目录和失败输出目录
 
 ---
 #### 软链接
@@ -66,6 +67,24 @@ failed_output_folder=failed
 soft_link=0
 ```
 1为开启软链接模式  
+0为关闭
+
+---
+#### 移动失败刮削文件至失败输出文件夹
+```
+[common]
+failed_move=1
+```
+1为开启  
+0为关闭
+
+---
+#### 自动退出
+```
+[common]
+auto_exit=0
+```
+1为开启  
 0为关闭
 
 ---
@@ -212,12 +231,6 @@ AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 ```
 AV_Data_Capture -c config_other.ini
 ```
-### 程序自动退出
-
-```
-AV_Data_Capture -a
-```
-输入参数即可在刮削结束后自动结束程序
 
 ## 多集影片处理
 **建议使用视频合并合并为一个视频文件**
