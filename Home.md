@@ -88,6 +88,15 @@ auto_exit=0
 0为关闭
 
 ---
+#### 翻译至简体中文
+```
+[common]
+transalte_to_sc = 1
+```
+1为开启  
+0为关闭
+
+---
 ### 网络设置
 ```
 [proxy]  
@@ -164,11 +173,12 @@ switch=1
 如要开启调试模式，请手动输入以上代码到```config.ini```中，开启后可在抓取中显示影片元数据
 
 ---
-### (可选)设置自定义目录和影片重命名规则
+### 设置自定义目录和影片重命名规则，标题最长字符数设置
 ```
 [Name_Rule]
 location_rule=actor+'/'+number
 naming_rule=number+'-'+title
+max_title_len = 50
 ```
 已有默认配置
 
