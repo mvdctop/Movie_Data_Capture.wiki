@@ -9,6 +9,7 @@
     * [配置](#配置configini)
     * [多目录影片处理](#多目录影片处理)
     * [多集影片处理](#多集影片处理)
+    * [Docker部署](#Docker部署)
     * [中文字幕处理](#中文字幕处理)
     * [异常处理（重要）](#异常处理重要)
 * [写在后面](#写在后面)
@@ -245,6 +246,9 @@ AV_Data_Capture -c config_other.ini
 ## 多集影片处理
 **建议使用视频合并合并为一个视频文件**
 可以把多集电影按照集数后缀命名为类似```ssni-xxx-cd1.mp4m,ssni-xxx-cd2.mp4，abp-xxx-CD1.mp4```的规则，只要含有```-CDn./-cdn.```类似命名规则，即可使用分集功能
+
+## Docker部署
+前往[VergilGao](https://github.com/VergilGao/docker-avdc)的教程
 
 ## 中文字幕处理
 
