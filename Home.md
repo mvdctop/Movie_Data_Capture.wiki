@@ -236,12 +236,45 @@ update_check=1
 AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 ```
 单次运行仅能处理一部影片
-### 配置文件选择
-可以用```-c```或者```--config```选择其他配置文件  
-默认值为```config.ini```
+
+## 预告片
 ```
-AV_Data_Capture -c config_other.ini
+[trailer]
+switch=0
 ```
+
+## 无码后缀
+```
+[uncensored]
+uncensored_prefix=S2M,BT,LAF,SMD
+```
+
+## 文件类型
+```
+[media]
+media_type=.mp4,.avi,.rmvb,.wmv,.mov,.mkv,.flv,.ts,.webm,.iso
+```
+影片后缀
+```
+sub_type=.smi,.srt,.idx,.sub,.sup,.psb,.ssa,.ass,.txt,.usf,.xss,.ssf,.rt,.lrc,.sbv,.vtt,.ttml
+```
+字幕后缀
+
+## 水印
+```
+[watermark]
+switch=1
+water=2
+```
+左上 0, 右上 1, 右下 2， 左下 3
+
+## 剧照
+```
+[extrafanart]
+switch=0
+extrafanart_folder=extrafanart
+```
+extrafanart_folder 剧照存储文件夹
 
 ## 多集影片处理
 **建议使用视频合并合并为一个视频文件**
