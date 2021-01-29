@@ -16,7 +16,7 @@
 
 # 快速开始:
 1. 下载[可执行程序](https://github.com/yoshiko2/AV_Data_Capture/#下载)或者源码
-1. 把软件拉到和电影的同一目录(暂不支持绝对路径工作)
+1. 把软件拉到和电影的同一目录
 2. 设置 config.ini 文件
 3. 运行软件等待完成
 4. 把 导出文件夹 导入至 Kodi, Emby, Jellyfin, Plex 中。
