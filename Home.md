@@ -14,7 +14,7 @@
     * [异常处理（重要）](#异常处理重要)
 * [写在后面](#写在后面)
 
-## 快速开始:
+# 快速开始:
 1. 下载[可执行程序](https://github.com/yoshiko2/AV_Data_Capture/#下载)或者源码
 1. 把软件拉到和电影的同一目录(暂不支持绝对路径工作)
 2. 设置 config.ini 文件
@@ -22,7 +22,7 @@
 4. 把 导出文件夹 导入至 Kodi, Emby, Jellyfin, Plex 中。
 5. emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
 
-## 使用 Docker
+# 使用 Docker
 Docker容器可以方便在在NAS上使用。
 
 1. 将docker目录中的内容下载下来
@@ -33,9 +33,7 @@ Docker容器可以方便在在NAS上使用。
 
 详细请看以下完整文档
 
-# 完整文档
-
-## 模块安装
+# 模块安装
 如果运行**源码**版，运行前请安装**Python环境**和安装以下**模块**  
 
 在终端 cmd/Powershell/Terminal 中输入以下代码来安装模块
@@ -44,8 +42,8 @@ Docker容器可以方便在在NAS上使用。
 pip install requests pyquery lxml Beautifulsoup4 pillow
 ```
 
-## 配置config.ini
-### 运行模式
+# 配置config.ini
+## 运行模式
 ```
 [common]
 main_mode=1
@@ -53,15 +51,15 @@ main_mode=1
 1为普通模式，  
 2为整理模式：仅根据女优把电影命名为番号并分类到女优名称的文件夹下
 
----
-#### 设置成功输出目录和失败输出目录
+
+### 设置成功输出目录和失败输出目录
 ```
 success_output_folder=JAV_outputd
 failed_output_folder=failed
 ```
 
----
-#### 软链接
+
+### 软链接
 方便PT下载完既想刮削又想继续上传的仓鼠党同志
 ```
 [common]
@@ -70,8 +68,8 @@ soft_link=0
 1为开启软链接模式  
 0为关闭
 
----
-#### 移动失败刮削文件至失败输出文件夹
+
+### 移动失败刮削文件至失败输出文件夹
 ```
 [common]
 failed_move=1
@@ -79,8 +77,8 @@ failed_move=1
 1为开启  
 0为关闭
 
----
-#### 自动退出
+
+### 自动退出
 ```
 [common]
 auto_exit=0
@@ -88,8 +86,8 @@ auto_exit=0
 1为开启  
 0为关闭
 
----
-#### 翻译至简体中文
+
+### 翻译至简体中文
 ```
 [common]
 transalte_to_sc = 1
@@ -97,8 +95,8 @@ transalte_to_sc = 1
 1为开启  
 0为关闭
 
----
-### 网络设置
+
+## 网络设置
 ```
 [proxy]  
 type=http
@@ -106,7 +104,7 @@ proxy=127.0.0.1:1081
 timeout=10  
 retry=3
 ```  
-#### 针对某些地区的代理设置
+### 针对某些地区的代理设置
 
 ```
 type=http
@@ -123,38 +121,38 @@ proxy=127.0.0.1:1081
 **本地代理软件开全局模式的用户同上**  
 **如果遇到tineout错误，可以把文件的proxy=后面的地址和端口删除，并开启代理软件全局模式，或者重启电脑，代理软件，网卡**  
 
----
-#### 连接超时重试设置
+
+### 连接超时重试设置
 ```
 timeout=10  
 ```
 10为超时重试时间 单位：秒
 
----
-#### 连接重试次数设置
+
+### 连接重试次数设置
 ```
 retry=3  
 ```
 3即为重试次数
 
----
-#### 检查更新开关
+
+### 检查更新开关
 ```
 [update]  
 update_check=1  
 ```
 0为关闭，1为开启，不建议关闭
 
----
-### 刮削网站优先级
+
+## 刮削网站优先级
 ```
 [priority]
 website=javbus,javdb,fanza,xcity,mgstage,fc2,avsox,jav321
 ```
 用```,```英文逗号分开网站，刮削顺序从左往右
 
----
-### 排除指定字符和目录
+
+## 排除指定字符和目录
 ```
 [escape]  
 literals=\  
@@ -164,8 +162,8 @@ folders=failed,JAV_output
 ```literals=``` 标题指定字符删除，例如```iterals=\()```，则删除标题中```\()```字符  
 ```folders=``` 指定目录，例如```folders=failed,JAV_output```，多目录刮削时跳过failed,JAV_output  
 
----
-### 调试模式
+
+## 调试模式
 ```
 [debug_mode]
 switch=1  
@@ -173,8 +171,8 @@ switch=1
 
 如要开启调试模式，请手动输入以上代码到```config.ini```中，开启后可在抓取中显示影片元数据
 
----
-### 设置自定义目录和影片重命名规则，标题最长字符数设置
+
+## 设置自定义目录和影片重命名规则，标题最长字符数设置
 ```
 [Name_Rule]
 location_rule=actor+'/'+number
@@ -183,8 +181,8 @@ max_title_len = 50
 ```
 已有默认配置
 
----
-### 命名参数
+
+## 命名参数
 ```
 title = 片名
 actor = 演员
@@ -205,21 +203,21 @@ series = 系列
 ### 例子：
 自定义规则方法：有两种元素，变量和字符，无论是任何一种元素之间连接必须要用加号 **+** ，比如：```'naming_rule=['+number+']-'+title```，其中冒号 ' ' 内的文字是字符，没有冒号包含的文字是变量，元素之间连接必须要用加号 **+** 
 
-### locaton_rule
+## locaton_rule
 该为影片路径规则
 目录结构规则：默认 ```location_rule=actor+'/'+number```
 
 **不推荐修改时在这里添加 title**，有时 title 过长，因为 Windows API 问题，抓取数据时新建文件夹容易出错。
 
-### naming_rule
+## naming_rule
 该为媒体库内标题的命名规则规则，NFO文件内标题<title>命名规则
 影片命名规则：默认 ```naming_rule=number+'-'+title```
 
 **在 Emby, Kodi等本地媒体库显示的标题，不影响目录结构下影片文件的命名**，依旧是 番号+后缀。
 
----
 
-### 更新开关
+
+## 更新开关
 ```
 [update]
 update_check=1
@@ -227,15 +225,20 @@ update_check=1
 
 1为开，0为关
 
-## 运行参数
+# 运行参数
 以下运行参数均为可选参数
-### 手动指定番号
+## 手动指定番号
 ```-n --number```  
 如果遇到番号比较奇葩的影片，同时存在于可刮削的网站，可用输入以下
 ```
 AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 ```
-单次运行仅能处理一部影片
+单次运行仅能处理一部影片  
+## 绝对/相对路径影片刮削
+```-p```  
+```
+./AV_Data_Capture -p /mnt/cache/
+```
 
 ## 预告片
 ```
@@ -276,11 +279,11 @@ extrafanart_folder=extrafanart
 ```
 extrafanart_folder 剧照存储文件夹
 
-## 多集影片处理
+# 多集影片处理
 **建议使用视频合并合并为一个视频文件**
 可以把多集电影按照集数后缀命名为类似```ssni-xxx-cd1.mp4m,ssni-xxx-cd2.mp4，abp-xxx-CD1.mp4```的规则，只要含有```-CDn./-cdn.```类似命名规则，即可使用分集功能
 
-## Docker部署
+# Docker部署
 前往[VergilGao](https://github.com/VergilGao/docker-avdc)的教程
 
 ## 中文字幕处理
@@ -290,35 +293,29 @@ extrafanart_folder 剧照存储文件夹
 当文件名包含:
 中文，字幕，-c., -C., 处理元数据时会加上**中文字幕**标签
 
-## 异常处理（重要）
+# 异常处理（重要）
 
-### 请确保软件是完整地！确保ini文件内容是和下载提供ini文件内容的一致的！
----
-### 关于软件打开就闪退
+请确保软件是完整地！确保ini文件内容是和下载提供ini文件内容的一致的！
+
+## 关于软件打开就闪退
 可以打开cmd命令提示符，把 ```AV_Data_capture.py/.exe```拖进cmd窗口回车运行，查看错误，出现的错误信息**依据以下条目解决**
 
----
-### 关于 ```Updata_check``` 和 ```JSON``` 相关的错误
+## 关于 ```Updata_check``` 和 ```JSON``` 相关的错误
 跳转 [网络设置](#网络设置)
 
----
-### 关于字幕文件移动功能
+## 关于字幕文件移动功能
 字幕文件前缀必须与影片文件前缀一致，才可以使用该功能
 
----
-### 关于```FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'JAV_output''``` 
+## 关于```FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'JAV_output''``` 
 在软件所在文件夹下新建 JAV_output 文件夹，可能是你没有把软件拉到和电影的同一目录
 
----
-### 关于连接拒绝的错误
+## 关于连接拒绝的错误
 请设置好[代理](#针对某些地区的代理设置)
 
----
-### 关于Nonetype,xpath报错
+## 关于Nonetype,xpath报错
 同上
 
----
-### 关于番号提取失败或者异常
+## 关于番号提取失败或者异常
 **可以提取元数据的网站:avsox, javbus, javdb, dmm(fanza), fc2, jav321, mgstage(素人)**
 
 目前作者已经完善了番号提取机制，功能较为强大，各大网站的影片请用以下规则命名（dmm(fanza)下载的影片除外）
@@ -333,22 +330,19 @@ kawd00969.mp4
 条件：文件名中间要有下划线或者减号"_","-"，没有多余的内容只有番号为最佳，可以让软件更好获取元数据
 对于多影片重命名，可以用 [ReNamer](http://www.den4b.com/products/renamer) 来批量重命名
 
-
----
-### 关于PIL/image.py
+## 关于PIL/image.py
 暂时无解，可能是网络问题或者pillow模块打包问题，你可以用源码运行（要安装好第一步的模块）  
 
-### 拖动法
+# 拖动法
 针对格式比较奇葩的番号  
 影片放在和程序同一目录下，拖动至```AV_Data_Capture.exe```，即可完成刮削和整理
 
+## 软件会自动把元数据获取成功的电影移动到 JAV_output 文件夹中，根据演员分类，失败的电影移动到failed文件夹中。
 
-### 软件会自动把元数据获取成功的电影移动到 JAV_output 文件夹中，根据演员分类，失败的电影移动到failed文件夹中。
+## 把JAV_output文件夹导入到 Emby, Kodi中，等待元数据刷新，完成
 
-### 把JAV_output文件夹导入到 Emby, Kodi中，等待元数据刷新，完成
-
-### 关于网络磁盘访问和使用
+# 关于网络磁盘访问和使用
 通过NFS,Samba等方式挂载到本地即可使用
 
-## 写在后面
+# 写在后面
 这个项目大家不必在很热门的社交平台宣传，在相应圈子讨论或者推荐即可
