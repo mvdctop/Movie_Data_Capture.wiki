@@ -313,7 +313,9 @@ extrafanart_folder 剧照存储文件夹
 请设置好[代理](#针对某些地区的代理设置)
 
 ## 关于Nonetype,xpath报错
-同上
+同上  
+
+https://t.me/joinchat/Sp_EczlfYiXVPycq
 
 ## 关于番号提取失败或者异常
 **可以提取元数据的网站:avsox, javbus, javdb, dmm(fanza), fc2, jav321, mgstage(素人)**
