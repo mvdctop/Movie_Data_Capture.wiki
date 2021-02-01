@@ -281,7 +281,9 @@ extrafanart_folder 剧照存储文件夹
 
 # 多集影片处理
 **建议使用视频合并合并为一个视频文件**
-可以把多集电影按照集数后缀命名为类似```ssni-xxx-cd1.mp4m,ssni-xxx-cd2.mp4，abp-xxx-CD1.mp4```的规则，只要含有```-CDn./-cdn.```类似命名规则，即可使用分集功能
+可以把多集电影按照集数后缀命名为类似```ssni-xxx-cd1.mp4m,ssni-xxx-cd2.mp4，abp-xxx-CD1.mp4```的规则，只要含有```-CDn./-cdn.```类似命名规则，即可使用分集功能  
+
+https://t.me/joinchat/Sp_EczlfYiXVPycq
 
 # Docker部署
 前往[VergilGao](https://github.com/VergilGao/docker-avdc)的教程
@@ -315,12 +317,10 @@ extrafanart_folder 剧照存储文件夹
 ## 关于Nonetype,xpath报错
 同上  
 
-https://t.me/joinchat/Sp_EczlfYiXVPycq
-
 ## 关于番号提取失败或者异常
 **可以提取元数据的网站:avsox, javbus, javdb, dmm(fanza), fc2, jav321, mgstage(素人)**
 
-目前作者已经完善了番号提取机制，功能较为强大，各大网站的影片请用以下规则命名（dmm(fanza)下载的影片除外）
+目前已经完善了番号提取机制，功能较为强大，各大网站的影片请用以下规则命名（dmm(fanza)下载的影片除外）
 ```
 COSQ-004.mp4
 ```
