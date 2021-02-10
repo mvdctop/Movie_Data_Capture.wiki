@@ -21,6 +21,7 @@
 3. 运行软件等待完成
 4. 把 导出文件夹 导入至 Kodi, Emby, Jellyfin, Plex 中。
 5. emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
+6. [本地代理连接教程](https://gwokshingcheung.blogspot.com/2018/05/ss.html)
 
 # 使用 Docker
 Docker容器可以方便在在NAS上使用。
