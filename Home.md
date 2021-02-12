@@ -284,8 +284,6 @@ extrafanart_folder 剧照存储文件夹
 **建议使用视频合并合并为一个视频文件**
 可以把多集电影按照集数后缀命名为类似```ssni-xxx-cd1.mp4m,ssni-xxx-cd2.mp4，abp-xxx-CD1.mp4```的规则，只要含有```-CDn./-cdn.```类似命名规则，即可使用分集功能  
 
-https://t.me/joinchat/Sp_EczlfYiXVPycq
-
 # Docker部署
 前往[VergilGao](https://github.com/VergilGao/docker-avdc)的教程
 
@@ -294,7 +292,9 @@ https://t.me/joinchat/Sp_EczlfYiXVPycq
 运行 ```AV_Data_capture.py/.exe```
 
 当文件名包含:
-中文，字幕，-c., -C., 处理元数据时会加上**中文字幕**标签
+中文，字幕，-c., -C., 处理元数据时会加上**中文字幕**标签  
+
+https://t.me/joinchat/Sp_Ec5dZmC3VnAH0
 
 # 异常处理（重要）
 
