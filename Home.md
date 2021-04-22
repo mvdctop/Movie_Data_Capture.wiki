@@ -305,7 +305,7 @@ extrafanart_folder 剧照存储文件夹
 当文件名包含:
 中文，字幕，-c., -C., 处理元数据时会加上**中文字幕**标签  
 
-https://t.me/joinchat/Sp_Ec5dZmC3VnAH0
+https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 
 # 异常处理（重要）
 
