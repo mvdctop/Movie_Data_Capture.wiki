@@ -306,8 +306,6 @@ extrafanart_folder 剧照存储文件夹
 当文件名包含:
 中文，字幕，-c., -C., 处理元数据时会加上**中文字幕**标签  
 
-https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
-
 # 异常处理（重要）
 
 请确保软件是完整地！确保ini文件内容是和下载提供ini文件内容的一致的！
