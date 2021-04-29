@@ -324,7 +324,9 @@ extrafanart_folder 剧照存储文件夹
 跳转 [网络设置](#网络设置)
 
 ## 关于字幕文件移动功能
-字幕文件前缀必须与影片文件前缀一致，才可以使用该功能
+字幕文件前缀必须与影片文件前缀一致，才可以使用该功能  
+
+https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 
 ## 关于```FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'JAV_output''``` 
 在软件所在文件夹下新建 JAV_output 文件夹，可能是你没有把软件拉到和电影的同一目录
