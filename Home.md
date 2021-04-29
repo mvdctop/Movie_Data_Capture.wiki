@@ -107,6 +107,7 @@ proxy=127.0.0.1:1080
 timeout=5
 retry=3
 cacert_file=
+multi_threading=1
 ```  
 ### 针对某些地区的代理设置
 
@@ -148,6 +149,12 @@ retry=3
 cacert_file=
 ```
 代理证书绝对或相对路径
+
+### 单影片多线程刮削
+```
+multi_threading=1
+```
+单影片刮削时多个源并发刮削，并非多影片并发刮削
 
 ## 检查更新开关
 ```
