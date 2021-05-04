@@ -255,11 +255,12 @@ update_check=1
 AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 ```
 单次运行仅能处理一部影片  
-## 绝对/相对路径影片刮削
+## 刮削其他目录的影片
 ```-p```  
 ```
 ./AV_Data_Capture -p /mnt/cache/
 ```
+可使用相对/绝对路径
 
 ## 预告片
 ```
