@@ -371,6 +371,6 @@ kawd00969.mp4
 # 写在后面
 这个项目大家不必在很热门的社交平台宣传，在相应圈子讨论或者推荐即可  
 
+### 维护开源项目是件困难的事情  
 ### 欢迎投喂  投喂就是更新的力量
-维护开源项目是件不容易的事情  
 ![](https://raw.githubusercontent.com/yoshiko2/AV_Data_Capture/master/alipay.png)
