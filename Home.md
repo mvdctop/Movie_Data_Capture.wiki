@@ -379,5 +379,5 @@ kawd00969.mp4
 
 ### 维护开源项目是件困难的事情  
 ### 欢迎投喂  投喂就是更新的力量
-### 作者穷逼学生，多少无所谓，建议100RMB起考虑
+### 作者穷逼学生，多少无所谓，建议49RMB起考虑
 ![](https://raw.githubusercontent.com/yoshiko2/AV_Data_Capture/master/alipay.png)
