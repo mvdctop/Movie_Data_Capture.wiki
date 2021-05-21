@@ -14,7 +14,7 @@
     * [Docker部署](#Docker部署)
     * [中文字幕处理](#中文字幕处理)
     * [异常处理（重要）](#异常处理重要)
-    * [javdb cookies相关](#javdb cookies相关)
+    * [javdb-cookies相关](#javdb-cookies相关)
 * [写在后面](#写在后面)
 
 # 快速开始:
@@ -364,7 +364,7 @@ kawd00969.mp4
 ## 关于PIL/image.py
 暂时无解，可能是网络问题或者pillow模块打包问题，你可以用源码运行（要安装好第一步的模块）  
 
-## javdb cookies相关
+## javdb-cookies相关
 支持通过Chrome浏览器访问javdb网站，并且进行用户登录后，获取仅用户登录时才能访问的页面信息，示例番号：FC2-735670 https://javdb网站/v/vO8Mn
 在EXE执行文件的当前目录(与config.ini相同目录)建立cookies文件`javdb9.json`，内容如下（以下各字段的数值部分数据为虚构，请按自己账户的真实登录数据填写）：
 ```json
