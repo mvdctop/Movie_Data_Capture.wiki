@@ -100,6 +100,14 @@ transalte_to_sc = 1
 1为开启  
 0为关闭
 
+### javdb演员获取
+```
+[common]
+;actor_gender value: female(♂) or male(♀) or both(♂ ♀) or all(♂ ♀ ⚧) 
+actor_gender=female
+```  
+⚧为跨性别者
+
 
 ## 网络设置
 ```
