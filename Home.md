@@ -364,6 +364,23 @@ kawd00969.mp4
 ## 关于PIL/image.py
 暂时无解，可能是网络问题或者pillow模块打包问题，你可以用源码运行（要安装好第一步的模块）  
 
+## javdb cookies相关
+支持通过Chrome浏览器访问javdb网站，并且进行用户登录后，获取仅用户登录时才能访问的页面信息，示例番号：FC2-735670 https://javdb网站/v/vO8Mn
+在EXE执行文件的当前目录(与config.ini相同目录)建立cookies文件`javdb9.json`，内容如下（以下各字段的数值部分数据为虚构，请按自己账户的真实登录数据填写）：
+```json
+{
+    "over18":"1",
+    "redirect_to":"%2Fv%2FvO8Mn",
+    "remember_me_token":"cbJdeaFpbHMiOnsibWVzc2FnZSI6IklrNVJjbTAzZFVSRVEpUVFhOVU0yNXhJZz09IiwiZXhwIjoiMjAyMS0wNS0xNVQxMzoyODoxNy4wMDBaIiwicHVyIjoiY29va2llLnJlbWVtYmVylX3Rva2VuIn19--a713d411b635889bff3fe3",
+    "_jdb_session":"asddefqfwfwwrfdsdaAmqKj1%2FvOrDQP4b7h%2BvGp7brvIShi2Y%2FHBUr%2BklApk06TfhBOK3g5gRImZzoi49GINH%2FK49o3W%2FX64ugBiUAcudN9b27Mg6Ohu%2Bx9Z7A4bbqmqCt7XR%2jMcdDG5czoYHJCPIPZQFU28Gd7Awc2jc5FM5CoIgSRyaYDy9ulTO7DlavxoNL%2F6OFEL%2FyaA6XUYTB2Gs1kpPiUDqwi854mo5%2FrNxMhTeBK%2BjXciazMtN5KlE5JIOfiWAjNrnx7SV3Hj%2FqPNxRxXFQyEwHr5TZa0Vk1%2FjbwWQ0wcIFfh%2FMLwwqKydAh%2FLndc%2Bmdv3e%2FJ%2BiL2--xhqYnMyVRlxJaN--u7n7tZtPd4kIaEbg%3D%3D",
+    "locale":"zh",
+    "__cfduid":"dee27116d98c2342a5cabc1fe0e7c2f3c91620479752",
+    "theme":"auto"
+}
+```
+通过浏览器插件(CookieBro或EdittThisCookie)或者直接在地址栏网站链接信息处都可以复制或者导出cookie内容（注意：需要先在Chrome浏览器中访问 https://javdb网站/login 勾选保持七天登录状态，并输入用户名、密码、图形验证码成功进行页面用户登录后，cookie内容才是有效登录数据），并填写到以上json文件的相应字段中。
+### 关于更多cookies登录相关点[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/483)
+
 # 拖动法
 针对格式比较奇葩的番号  
 影片放在和程序同一目录下，拖动至```AV_Data_Capture.exe```，即可完成刮削和整理
