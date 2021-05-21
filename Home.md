@@ -18,9 +18,8 @@
 * [写在后面](#写在后面)
 
 # 快速开始:
-1. 下载[可执行程序](https://github.com/yoshiko2/AV_Data_Capture/#下载)或者源码
-1. 把软件拉到和电影的同一目录
-2. 设置 config.ini 文件
+1. 下载[可执行程序](https://github.com/yoshiko2/AV_Data_Capture/#下载)或者源码运行(高级用户/开发者)
+2. 把软件拉到和电影的同一目录
 3. 运行软件等待完成
 4. 把 导出文件夹 导入至 Kodi, Emby, Jellyfin, Plex 中。
 5. emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
