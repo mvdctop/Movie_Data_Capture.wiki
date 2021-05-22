@@ -401,7 +401,7 @@ kawd00969.mp4
 ## 把JAV_output文件夹导入到 Emby, Kodi中，等待元数据刷新，完成
 
 # NAS的食用方式
-Windows，MacOS映射网络驱动器放置程序后使用  
+Windows，MacOS ``映射网络驱动器``放置程序后使用  
 Linux 挂载NFS后使用  
 
 # 写在后面
