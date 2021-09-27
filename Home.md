@@ -373,7 +373,20 @@ kawd00969.mp4
 ## 关于PIL/image.py
 暂时无解，可能是网络问题或者pillow模块打包问题，你可以用源码运行（要安装好第一步的模块）  
 
-## javdb-cookies相关
+# 配置文件位置
+config.ini默认与程序同一目录  
+对于多位置刮削，config.ini必须在当前路径太不方便了，先改为依次尝试如下路径，以找到的第一个为准，后续不再尝试。
+```
+./config.ini
+~/avdc.ini
+~/.avdc.ini
+~/.avdc/config.ini
+~/.config/avdc/config.ini
+```
+这里的～路径符号在*nix中代表$HOME目录，在Windows中代表%USERPROFILE%目录。
+各人可按自己使用喜好和隐私要求，选择配置文件放置位置。
+
+# javdb-cookies相关
 支持通过Chrome浏览器访问javdb网站，并且进行用户登录后，获取仅用户登录时才能访问的页面信息，示例番号：FC2-735670 https://javdb网站/v/vO8Mn
 在EXE执行文件的当前目录(与config.ini相同目录)建立cookies文件`javdb9.json`，内容如下（以下各字段的数值部分数据为虚构，请按自己账户的真实登录数据填写）：
 ```json
@@ -389,19 +402,6 @@ kawd00969.mp4
 ```
 通过浏览器插件(CookieBro或EdittThisCookie)或者直接在地址栏网站链接信息处都可以复制或者导出cookie内容（注意：需要先在Chrome浏览器中访问 https://javdb网站/login 勾选保持七天登录状态，并输入用户名、密码、图形验证码成功进行页面用户登录后，cookie内容才是有效登录数据），并填写到以上json文件的相应字段中。
 ### 关于更多cookies登录相关点[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/483)
-
-## 配置文件位置
-config.ini默认与程序同一目录  
-对于多位置刮削，config.ini必须在当前路径太不方便了，先改为依次尝试如下路径，以找到的第一个为准，后续不再尝试。
-```
-./config.ini
-~/avdc.ini
-~/.avdc.ini
-~/.avdc/config.ini
-~/.config/avdc/config.ini
-```
-这里的～路径符号在*nix中代表$HOME目录，在Windows中代表%USERPROFILE%目录。
-各人可按自己使用喜好和隐私要求，选择配置文件放置位置。
 
 # 拖动法
 针对格式比较奇葩的番号  
