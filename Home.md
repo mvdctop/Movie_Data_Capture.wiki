@@ -335,27 +335,27 @@ AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 
 请确保软件是完整地！确保ini文件内容是和下载提供ini文件内容的一致的！
 
-## 关于软件打开就闪退
+* 关于软件打开就闪退
 可以打开cmd命令提示符，把 ```AV_Data_capture.py/.exe```拖进cmd窗口回车运行，查看错误，出现的错误信息**依据以下条目解决**
 
-## 关于 ```Updata_check``` 和 ```JSON``` 相关的错误
+* 关于 ```Updata_check``` 和 ```JSON``` 相关的错误
 跳转 [网络设置](#网络设置)
 
-## 关于字幕文件移动功能
+* 关于字幕文件移动功能
 字幕文件前缀必须与影片文件前缀一致，才可以使用该功能  
 
 https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 
-## 关于```FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'JAV_output''``` 
+* 关于```FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'JAV_output''``` 
 在软件所在文件夹下新建 JAV_output 文件夹，可能是你没有把软件拉到和电影的同一目录
 
-## 关于连接拒绝的错误
+* 关于连接拒绝的错误
 请设置好[代理](#针对某些地区的代理设置)
 
-## 关于Nonetype,xpath报错
+* 关于Nonetype,xpath报错
 同上  
 
-## 关于番号提取失败或者异常
+* 关于番号提取失败或者异常
 **可以提取元数据的网站:avsox, javbus, javdb, dmm(fanza), fc2, jav321, mgstage(素人)**
 
 目前已经完善了番号提取机制，功能较为强大，各大网站的影片请用以下规则命名（dmm(fanza)下载的影片除外）
@@ -370,7 +370,7 @@ kawd00969.mp4
 条件：文件名中间要有下划线或者减号"_","-"，没有多余的内容只有番号为最佳，可以让软件更好获取元数据
 对于多影片重命名，可以用 [ReNamer](http://www.den4b.com/products/renamer) 来批量重命名
 
-## 关于PIL/image.py
+* 关于PIL/image.py
 暂时无解，可能是网络问题或者pillow模块打包问题，你可以用源码运行（要安装好第一步的模块）  
 
 # 配置文件位置
@@ -401,7 +401,7 @@ config.ini默认与程序同一目录
 }
 ```
 通过浏览器插件(CookieBro或EdittThisCookie)或者直接在地址栏网站链接信息处都可以复制或者导出cookie内容（注意：需要先在Chrome浏览器中访问 https://javdb网站/login 勾选保持七天登录状态，并输入用户名、密码、图形验证码成功进行页面用户登录后，cookie内容才是有效登录数据），并填写到以上json文件的相应字段中。
-### 关于更多cookies登录相关点[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/483)
+* 关于更多cookies登录相关点[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/483)
 
 # 拖动法
 针对格式比较奇葩的番号  
@@ -416,8 +416,8 @@ Windows，MacOS ``映射网络驱动器``放置程序后使用
 Linux 挂载NFS后使用  
 
 # 写在后面
-**严禁**在中国大陆内的社交平台宣传此项目，在**相应圈子**讨论或者推荐即可  
-维护开源项目是件困难的事情  
-欢迎投喂  投喂就是更新的力量
-作者穷逼学生，多少无所谓，建议49RMB起考虑
+* **严禁**在中国大陆内的社交平台宣传此项目，在**相应圈子**讨论或者推荐即可  
+* 维护开源项目是件困难的事情  
+* 欢迎投喂  投喂就是更新的力量
+* 学业百忙中抽空维护项目，也是穷逼学生，捐助多少无所谓，建议49RMB起考虑，感谢！
 ![](https://raw.githubusercontent.com/yoshiko2/AV_Data_Capture/master/donate.png)
