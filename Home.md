@@ -20,15 +20,6 @@ Docker容器可以方便在在NAS上使用。
 
 详细请看以下完整文档
 
-# 模块安装
-如果运行**源码**版，运行前请安装**Python环境**和安装以下**模块**  
-
-在终端 cmd/Powershell/Terminal 中输入以下代码来安装模块
-
-```
-pip install requests pyquery lxml Beautifulsoup4 pillow
-```
-
 # 配置config.ini
 ## 运行模式
 ```
@@ -293,14 +284,6 @@ extrafanart_folder=extrafanart
 ```
 extrafanart_folder 剧照存储文件夹
 
-# 多集影片处理
-**建议使用视频合并合并为一个视频文件**
-可以把多集电影按照集数后缀命名为类似  
-```ssni-xxx-cd1.mp4```  
-```ssni-xxx-cd2.mp4```  
-```abp-xxx-CD1.mp4```  
-上述规则，只要含有```-CDn./-cdn.```类似命名规则，即可使用分集功能  
-
 # 运行参数
 以下运行参数均为可选参数
 ## 手动指定番号
@@ -321,6 +304,14 @@ AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 ```AV_Data_Capture -q``` '波多野' 只刮削或整理文件完全路径中包含波多野三个字的视频文件。  
 ```AV_Data_Capture -q '\.iso$|\.ts$'``` 后缀是.iso或者.ts的视频文件才加入处理清单。  
 
+# 多集影片处理
+**建议使用视频合并合并为一个视频文件**
+可以把多集电影按照集数后缀命名为类似  
+```ssni-xxx-cd1.mp4```  
+```ssni-xxx-cd2.mp4```  
+```abp-xxx-CD1.mp4```  
+上述规则，只要含有```-CDn./-cdn.```类似命名规则，即可使用分集功能  
+
 # Docker部署
 前往[VergilGao](https://github.com/VergilGao/docker-avdc)的教程
 
@@ -335,27 +326,34 @@ AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 
 请确保软件是完整地！确保ini文件内容是和下载提供ini文件内容的一致的！
 
-* 关于软件打开就闪退
+* 关于软件打开就闪退  
+
 可以打开cmd命令提示符，把 ```AV_Data_capture.py/.exe```拖进cmd窗口回车运行，查看错误，出现的错误信息**依据以下条目解决**
 
-* 关于 ```Updata_check``` 和 ```JSON``` 相关的错误
-跳转 [网络设置](#网络设置)
+* 关于 ```Updata_check``` 和 ```JSON``` 相关的错误  
 
-* 关于字幕文件移动功能
-字幕文件前缀必须与影片文件前缀一致，才可以使用该功能  
+跳转 [网络设置](#网络设置)
+  
+  
+* 关于字幕文件移动功能  
+
+字幕文件前缀必须与影片文件前缀一致，才可以使用该功能
+
+* 关于```FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'JAV_output''```   
+
+在软件所在文件夹下新建 JAV_output 文件夹，可能是你没有把软件拉到和电影的同一目录
+
+* 关于连接拒绝的错误  
+
+请设置好[代理](#针对某些地区的代理设置)
+
+* 关于Nonetype,xpath报错  
+
+同上  
 
 https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 
-* 关于```FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'JAV_output''``` 
-在软件所在文件夹下新建 JAV_output 文件夹，可能是你没有把软件拉到和电影的同一目录
-
-* 关于连接拒绝的错误
-请设置好[代理](#针对某些地区的代理设置)
-
-* 关于Nonetype,xpath报错
-同上  
-
-* 关于番号提取失败或者异常
+* 关于番号提取失败或者异常  
 **可以提取元数据的网站:avsox, javbus, javdb, dmm(fanza), fc2, jav321, mgstage(素人)**
 
 目前已经完善了番号提取机制，功能较为强大，各大网站的影片请用以下规则命名（dmm(fanza)下载的影片除外）
@@ -414,6 +412,22 @@ config.ini默认与程序同一目录
 # NAS的食用方式
 Windows，MacOS ``映射网络驱动器``放置程序后使用  
 Linux 挂载NFS后使用  
+
+# 使用源码运行
+* 高级用户及开发者使用
+
+如果运行**源码**版，运行前请安装**Python环境**和安装以下**模块**  
+
+在终端中输入以下代码来安装模块
+
+* Windows
+```
+pip install -r requirements.txt
+```
+* Linux / *BSD / MacOS
+```
+pip3 install -r requirements.txt
+```
 
 # 写在后面
 * **严禁**在中国大陆内的社交平台宣传此项目，在**相应圈子**讨论或者推荐即可  
