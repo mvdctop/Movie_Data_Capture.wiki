@@ -407,9 +407,9 @@ config.ini默认与程序同一目录
 针对格式比较奇葩的番号  
 影片放在和程序同一目录下，拖动至```AV_Data_Capture.exe```，即可完成刮削和整理
 
-## 软件会自动把元数据获取成功的电影移动到 JAV_output 文件夹中，根据演员分类，失败的电影移动到failed文件夹中。
+* 软件会自动把元数据获取成功的电影移动到 JAV_output 文件夹中，根据演员分类，失败的电影移动到failed文件夹中。
 
-## 把JAV_output文件夹导入到 Emby, Kodi中，等待元数据刷新，完成
+* 把JAV_output文件夹导入到 Emby, Kodi中，等待元数据刷新，完成
 
 # NAS的食用方式
 Windows，MacOS ``映射网络驱动器``放置程序后使用  
