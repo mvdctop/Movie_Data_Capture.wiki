@@ -96,13 +96,14 @@ stop_counter=0
 ; 以上两个参数配合使用可以以多次少量的方式刮削或整理数千个文件而不触发翻译或元数据站封禁
 ```  
 程序启动参数'-o 日志目录'则可生成日志，检查几周内日志可找出失败文件手工处理。
-最近更新：已改为默认开启，避免忘记开启日志而无法找回错误改名或移动的文件，默认日志目录以及关闭日志的方法可通过运行程序时带参数--help来查看  
+日志默认开启，默认日志目录以及关闭日志的方法，可通过运行程序时带参数``--help``来查看  
 
 如果确实需要关闭日志功能，命令行显式指定参数--log-dir=即可，等号后留空，或者填入/dev/null(Linux/MAC OSX)或NUL(Windows)。
-默认日志目录
-Windows:
-win+R打开运行输入``%USERPROFILE%\.avlogs Windows``回车  
-``$HOME/.avlogs 或 ~/.avlogs Linux/Mac OSX``  
+#### 默认日志目录
+* Windows  
+win+R打开运行输入``%USERPROFILE%\.avlogs``回车  
+* MacOS  
+``$HOME/.avlogs 或 ~/.avlogs``  
 
 ---
 
