@@ -450,7 +450,15 @@ config.ini默认与程序同一目录
     "theme":"auto"
 }
 ```
-通过浏览器插件(CookieBro或EdittThisCookie)或者直接在地址栏网站链接信息处都可以复制或者导出cookie内容（注意：需要先在Chrome浏览器中访问 https://javdb网站/login 勾选保持七天登录状态，并输入用户名、密码、图形验证码成功进行页面用户登录后，cookie内容才是有效登录数据），并填写到以上json文件的相应字段中。
+通过浏览器插件(CookieBro或EdittThisCookie)或者直接在地址栏网站链接信息处都可以复制或者导出cookie内容（注意：需要先在Chrome浏览器中访问 https://javdb网站/login 勾选保持七天登录状态，并输入用户名、密码、图形验证码成功进行页面用户登录后，cookie内容才是有效登录数据），并填写到以上json文件的相应字段中。  
+
+与config.ini类似，为javdb9.json和javdb30.json提供路径搜索次序，按以下次序查找文件，以找到的第一个文件为准，不再向下尝试。  
+```
+./javdb9.json
+~/javdb9.json
+~/.avdc/javdb9.json
+~/.local/share/avdc/javdb9.json
+```
 * 关于更多cookies登录相关点[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/483)
 
 # 拖动法
