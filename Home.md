@@ -66,7 +66,7 @@ auto_exit=0
 0为关闭
 
 
-### 翻译至简体中文
+### 影片标签翻译至简体中文
 ```
 [common]
 transalte_to_sc = 1
@@ -284,7 +284,7 @@ values=title,outline
 [transalte]
 service_site=translate.google.cn
 ```
-翻译站点，请参考[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/599)
+谷歌翻译站点，请参考[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/599)
 
 ---
 
