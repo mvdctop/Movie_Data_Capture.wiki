@@ -96,23 +96,16 @@ stop_counter=0
 ; 以上两个参数配合使用可以以多次少量的方式刮削或整理数千个文件而不触发翻译或元数据站封禁
 ```  
 程序启动参数'-o 日志目录'则可生成日志，检查几周内日志可找出失败文件手工处理。
-最近更新：已改为默认开启，避免忘记开启日志而无法找回错误改名或移动的文件，默认日志目录以及关闭日志的方法可通过运行程序时带参数--help来查看
+最近更新：已改为默认开启，避免忘记开启日志而无法找回错误改名或移动的文件，默认日志目录以及关闭日志的方法可通过运行程序时带参数--help来查看  
 
+---
 
-## 网络设置
-```
-[proxy]
-switch=0
-type=http
-proxy=127.0.0.1:1080
-timeout=5
-retry=3
-cacert_file=
-multi_threading=1
-```  
+## 网络设置 
+
 ### 手动代理设置
 
 ```
+[proxy]
 switch=0
 ```
 代理开关 1开0关  
@@ -120,11 +113,13 @@ switch=0
 * 开启时下文proxy需输入本地代理地址和端口  
 
 ```
+[proxy]
 type=http
 ```
 代理类型 http或socks5
 
 ```
+[proxy]
 proxy=127.0.0.1:1081  
 ```
 
@@ -136,6 +131,7 @@ proxy=127.0.0.1:1081
 
 ### 连接超时重试设置
 ```
+[proxy]
 timeout=10  
 ```
 10为超时重试时间 单位：秒
@@ -143,36 +139,44 @@ timeout=10
 
 ### 连接重试次数设置
 ```
+[proxy]
 retry=3  
 ```
 3即为重试次数
 
 ### 本地代理证书（可选高级）
 ```
+[proxy]
 cacert_file=
 ```
 代理证书绝对或相对路径
 
 ### 单影片多线程刮削
 ```
+[proxy]
 multi_threading=1
 ```
-单影片刮削时多个源并发刮削，并非多影片并发刮削
+单影片刮削时多个源并发刮削，并非多影片并发刮削  
+
+---
 
 ## 检查更新开关
 ```
 [update]  
 update_check=1  
 ```
-0为关闭，1为开启，不建议关闭
+0为关闭，1为开启，不建议关闭  
 
+---
 
 ## 刮削网站优先级
 ```
 [priority]
 website=javbus,javdb,fanza,xcity,mgstage,fc2,avsox,jav321
 ```
-用```,```英文逗号分开网站，刮削顺序从左往右
+用```,```英文逗号分开网站，刮削顺序从左往右  
+
+---
 
 
 ## 排除指定字符和目录
@@ -185,6 +189,8 @@ folders=failed,JAV_output
 ```literals=``` 标题指定字符删除，例如```iterals=\()```，则删除标题中```\()```字符  
 ```folders=``` 指定目录，例如```folders=failed,JAV_output```，多目录刮削时跳过failed,JAV_output  
 
+---
+
 
 ## 调试模式
 ```
@@ -192,8 +198,9 @@ folders=failed,JAV_output
 switch=1  
 ```
 
-如要开启调试模式，请手动输入以上代码到```config.ini```中，开启后可在抓取中显示影片元数据
+如要开启调试模式，请手动输入以上代码到```config.ini```中，开启后可在抓取中显示影片元数据  
 
+---
 
 ## 设置自定义目录和影片重命名规则，标题最长字符数设置
 ```
@@ -204,8 +211,7 @@ max_title_len = 50
 ```
 已有默认配置
 
-
-## 命名参数
+### 命名参数
 ```
 title = 片名
 actor = 演员
@@ -237,25 +243,65 @@ series = 系列
 
 **在 Emby, Kodi等本地媒体库显示的标题，不影响目录结构下影片文件的命名**，依旧是 番号+后缀。  
 
+---
+
 ## 更新开关
 ```
 [update]
 update_check=1
-```
+```  
+---
 
 1为开，0为关
+
+## 机器翻译
+```
+[transalte]
+switch=0
+```  
+1为开，0为关
+```
+[transalte]
+engine=google-free
+```  
+翻译引擎 可选```google-free```和```azure```
+```
+[transalte]
+key=
+```  
+azure翻译密钥，仅供翻译引擎选择azure时使用
+```
+[transalte]
+delay=1
+```
+翻译延迟（秒），强烈建议设置为1及以上，以免触发反爬
+```
+[transalte]
+values=title,outline
+```
+要翻译的元数据类型
+```
+[transalte]
+service_site=translate.google.cn
+```
+翻译站点，请参考[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/599)
+
+---
+
 
 ## 预告片
 ```
 [trailer]
 switch=0
-```
+```  
+---
 
 ## 无码后缀
 ```
 [uncensored]
 uncensored_prefix=S2M,BT,LAF,SMD
-```
+```  
+---
 
 ## 文件类型
 ```
@@ -268,13 +314,17 @@ sub_type=.smi,.srt,.idx,.sub,.sup,.psb,.ssa,.ass,.txt,.usf,.xss,.ssf,.rt,.lrc,.s
 ```
 字幕后缀
 
+---
+
 ## 水印
 ```
 [watermark]
 switch=1
 water=2
 ```
-左上 0, 右上 1, 右下 2， 左下 3
+左上 0, 右上 1, 右下 2， 左下 3  
+
+---
 
 ## 剧照
 ```
@@ -282,7 +332,9 @@ water=2
 switch=0
 extrafanart_folder=extrafanart
 ```
-extrafanart_folder 剧照存储文件夹
+extrafanart_folder 剧照存储文件夹  
+
+---
 
 # 运行参数
 以下运行参数均为可选参数
