@@ -410,8 +410,6 @@ AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 
 同上  
 
-https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
-
 * 关于番号提取失败或者异常  
 **可以提取元数据的网站:avsox, javbus, javdb, dmm(fanza), fc2, jav321, mgstage(素人)**
 
@@ -495,6 +493,9 @@ pip install -r requirements.txt
 ```
 pip3 install -r requirements.txt
 ```
+
+# 讨论群
+https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 
 # 写在后面
 * **严禁**在中国大陆内的社交平台宣传此项目，在**相应圈子**讨论或者推荐即可  
