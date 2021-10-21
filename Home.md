@@ -105,6 +105,43 @@ win+R打开运行输入``%USERPROFILE%\.avlogs``回车
 * MacOS  
 ``$HOME/.avlogs 或 ~/.avlogs``  
 
+#### 关闭默认日志
+**Windows**
+按下`Win+R`热键出现运行对话框，输入`cmd`按下回车；
+在打开的命令行窗口（有些人叫它DOS窗口）里输入`rmdir /S .avlogs`按下回车（注意avlogs前面有个点）；
+想一两秒钟是不是确定要删光日志，确定后按下`Y`回车；
+最后输入`type nul >> .avlogs`生成同名空文件，搞定收工。
+
+如何恢复默认日志功能：打开命令行窗口后输入`del /Q .avlogs`即可。
+
+注意要按`Win+R`运行的cmd窗口，初始目录才确定是用户目录，如果是通过其它方式启动的命令行窗口，例如从文件管理器地址栏输入cmd，可能需要先切换当前目录到用户目录：`CD /D %USERPROFILE%`然后再进行以上操作。
+
+最后是无废话版本
+先`Win+R`，然后复制粘贴以下内容并按下回车，看到`Done.`说明成功。
+`cmd /C cd /D %USERPROFILE% && rmdir /S /Q .avlogs && type nul >> .avlogs && if exist .avlogs echo Done. && pause`
+
+***nix**
+直接无废话版，打开终端窗口输入命令行：
+`rm -rf ~/.avlogs && touch ~/.avlogs`
+
+### 刮削失败文件开关
+```
+[common]
+ignore_failed_list=0
+```
+
+### 下载已刮削影片缺失信息
+```
+[common]
+download_only_missing_images=1
+```
+默认1
+功能为只下载缺少的图片，再次刮削，或者模式3，目的只是为了补齐.nfo元数据信息或者前次未下载的剧照等缺少信息时，能较大的提升速度，并且降低数据源的网络请求次数，节省时间。
+- 例如首次刮削没打开翻译，以便生成日语title的路径而非质量较差的翻译结果。再次模式3原地刮削时打开了翻译，目的是更新.nfo内的元数据title和outline为翻译文字，启用此选项后，没缺少图片时不会再次下载图片。
+- 再如整理的旧数据没有剧照，用模式3补上剧照下载，那么在封面图片没有缺少时就不会下载，只会更新.nfo和补齐剧照。
+
+值为1时，或存在命令行参数-i时，扫描电影文件夹时将忽略faild_folder中的failed_list.txt失败文件清单，可用于重新尝试刮削失败视频，与5.0.1版本以前的版本行为一致（即：始终从头开始，而不是略过失败文件）。
+
 ---
 
 ## 网络设置 
@@ -341,12 +378,41 @@ extrafanart_folder=extrafanart
 ```
 extrafanart_folder 剧照存储文件夹  
 
+## 剧情简介
+```
+[storyline]
+site=avno1
+censored_site=airav,xcity,amazon
+uncensored_site=58avgo
+run_mode=1
+show_result=0
+```
+website为javbus javdb avsox xcity carib时  
+site censored_site uncensored_site 为获取剧情简介信息的可选数据源站点列表。   
+列表内站点同时并发查询，优先级从左到右，靠左站点没数据才会采用后面站点获得的。  
+其中airav avno1 58avgo是中文剧情简介，区别是airav只能查有码，avno1有码无码都能查，58avgo只能查无码或者流出破解马赛克的影片(此功能没使用)。    
+xcity和amazon是日语的，由于amazon商城没有番号信息，选中对应DVD的准确率仅99.6%。如果三个列表全部为空则不查询，    
+设置成不查询可大幅提高刮削速度。  
+
+* `run_mode`:运行模式：0:顺序执行(最慢) 1:线程池(默认值) 2:进程池(启动开销比线程池大，并发站点越多越快)
+* `show_result`:剧情简介调试信息 0关闭 1简略 2详细(详细部分不记入日志)，剧情简介失效时可打开2查看原因
+
+
 ---
 
 # 运行参数
+## 覆盖配置文件
 以下运行参数均为可选参数
+- `--help`输出的帮助信息末尾，以及avdc每次启动后的提示信息中，都将显示目前正在使用的配置文件完全路径，以避免无任何信息反馈的黑箱操作。
+- `-m 数字`或`--main-mode 数字`，覆盖配置文件中[common]小节中的main_mode。
+- `-d 数字`或`--nfo-skip-days 数字`，覆盖配置文件中[common]小节中的nfo_skip_days。最近N天内被修改过.nfo的电影将被跳过，为0则不跳过任何文件，配合`-c`增量处理时使用，可以分多次处理完几千个文件。
+- `-c 数字`或`--stop-counter 数字`，覆盖配置文件中[common]小节中的stop_counter。用来限制本次运行处理电影的个数，-c1只处理一个电影文件即退出。
+- `-i`或`--ignore-failed-list`，覆盖配置文件中[common]小节中的ignore_failed_list。使用此参数会忽略failed_list.txt列表，被记录为失败后的文件也将再此重试。
+- `-g`或`--debug`，覆盖配置文件中[debug_mode]小节中的switch，使用此参数时等同于设置了[debug_mode]小节中的switch=1，有时用参数比修改ini文件更加方便快捷。
+- `-z`或`--zero-operation`，零操作功能，使用此参数时，程序不会进行任何真实的刮削操作，而是“假装”执行一遍整个削刮任务，可以用此参数预览一下接下来将处理的全部电影是否是自己需要的，及被识别出的number是否正确，结合`-q`参数可以缩小查询范围。
+
 ## 手动指定番号
-```-n --number```  
+`-n`或`--number`   
 如果遇到番号比较奇葩的影片，同时存在于可刮削的网站，可用输入以下
 ```
 AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
