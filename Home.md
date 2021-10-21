@@ -2,7 +2,7 @@
 
 
 # 快速开始:
-1. 下载[可执行程序](https://github.com/yoshiko2/AV_Data_Capture/#下载)或者源码运行(高级用户/开发者)
+1. 下载[可执行程序](https://github.com/yoshiko2/AV_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)
 2. [**代理设置**](#手动代理设置) | [本地代理连接教程](https://gwokshingcheung.blogspot.com/2018/05/ss.html) [教程2](https://www.quchao.net/ShadowsocksR.html#%E9%80%89%E9%A1%B9%E8%AE%BE%E7%BD%AE) [教程3](https://ssr.tools/116)
 3. 把软件拉到和电影的同一目录
 4. 运行软件等待完成
