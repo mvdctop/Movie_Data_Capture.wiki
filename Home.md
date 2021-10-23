@@ -376,8 +376,10 @@ water=2
 [extrafanart]
 switch=0
 extrafanart_folder=extrafanart
+parallel_download=5
 ```
-extrafanart_folder 剧照存储文件夹  
+* extrafanart_folder 剧照存储文件夹  
+* parallel_download=5 多线程下载队列数  0则关闭多线程 过多则容易导致封IP
 
 ## 剧情简介
 ```
