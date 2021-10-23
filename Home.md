@@ -258,6 +258,7 @@ max_title_len = 50
 ### 命名参数
 ```
 title = 片名
+original_title = 原生片名（未翻译片名）
 actor = 演员
 studio = 公司
 director = 导演
