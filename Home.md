@@ -8,6 +8,7 @@
 4. 运行软件等待完成
 5. 把 导出文件夹 导入至 Kodi, Emby, Jellyfin, Plex 中。
 * emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
+* PLEX要安装插件：XBMC nfo Movies Importer
 
 # 使用 Docker
 Docker容器可以方便在在NAS上使用。
