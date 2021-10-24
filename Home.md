@@ -378,6 +378,7 @@ switch=0
 extrafanart_folder=extrafanart
 parallel_download=5
 ```
+* switch 剧照下载开关
 * extrafanart_folder 剧照存储文件夹  
 * parallel_download=5 多线程下载队列数  0则关闭多线程 过多则容易导致封IP
 
