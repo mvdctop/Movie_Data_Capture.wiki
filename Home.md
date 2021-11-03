@@ -386,9 +386,9 @@ parallel_download=5
 ## 剧情简介
 ```
 [storyline]
-site=avno1
-censored_site=airav,xcity,amazon
-uncensored_site=58avgo
+site=1:avno1,4:airavwiki
+censored_site=2:airav,5:xcity,6:amazon
+uncensored_site=3:58avgo
 run_mode=1
 show_result=0
 ```
@@ -402,7 +402,16 @@ xcity和amazon是日语的，由于amazon商城没有番号信息，选中对应
 * `run_mode`:运行模式：0:顺序执行(最慢) 1:线程池(默认值) 2:进程池(启动开销比线程池大，并发站点越多越快)
 * `show_result`:剧情简介调试信息 0关闭 1简略 2详细(详细部分不记入日志)，剧情简介失效时可打开2查看原因
 
+---
 
+## 简/繁中文输出
+```
+[cc_convert]
+mode=1
+vars=actor,director,label,outline,series,studio,tag,title
+```
+* mode 繁简转换开关 0:不转换 1:繁转简 2:简转繁
+* vars 需转换的元数据
 ---
 
 # 运行参数
