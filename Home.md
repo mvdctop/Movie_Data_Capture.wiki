@@ -583,7 +583,7 @@ https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 * 维护开源项目是件困难的事情  
 ### 欢迎投喂  投喂就是更新的力量
 ### 学业百忙中抽空维护项目，作者穷逼学生，多少无所谓，建议49RMB起考虑（一天的饭钱）
-![](https://z3.ax1x.com/2021/11/13/Iyb48x.png)
+![](https://i.loli.net/2021/11/14/xnVZY46Wq3zfryM.png)
 ### 接活 业务范围：
 ✅ 爬虫/程序   
 ✅ 业界领先的专业JAV挂削/管理方案提供商  
