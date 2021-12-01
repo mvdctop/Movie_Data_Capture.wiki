@@ -415,6 +415,14 @@ vars=actor,director,label,outline,series,studio,tag,title
 * vars 需转换的元数据
 ---
 
+## javdb域名
+```
+[javdb]
+sites=33,34
+```
+* 设置最新的javdb域名后缀
+* javdb更多用法请[这里](#javdb-cookies相关)
+
 # 运行参数
 ## 覆盖配置文件
 以下运行参数均为可选参数
