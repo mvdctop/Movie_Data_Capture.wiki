@@ -532,7 +532,7 @@ config.ini默认与程序同一目录
 
 # javdb-cookies相关
 支持通过Chrome浏览器访问javdb网站，并且进行用户登录后，获取仅用户登录时才能访问的页面信息，示例番号：FC2-735670 https://javdb网站/v/vO8Mn
-在EXE执行文件的当前目录(与config.ini相同目录)建立cookies文件`javdb9.json`，内容如下（以下各字段的数值部分数据为虚构，请按自己账户的真实登录数据填写）：
+在EXE执行文件的当前目录(与config.ini相同目录)建立cookies文件`javdb数字后缀.json`，内容如下（以下各字段的数值部分数据为虚构，请按自己账户的真实登录数据填写）：
 ```json
 {
     "over18":"1",
@@ -546,13 +546,14 @@ config.ini默认与程序同一目录
 ```
 通过浏览器插件(CookieBro或EdittThisCookie)或者直接在地址栏网站链接信息处都可以复制或者导出cookie内容（注意：需要先在Chrome浏览器中访问 https://javdb网站/login 勾选保持七天登录状态，并输入用户名、密码、图形验证码成功进行页面用户登录后，cookie内容才是有效登录数据），并填写到以上json文件的相应字段中。  
 
-与config.ini类似，为javdb9.json和javdb30.json提供路径搜索次序，按以下次序查找文件，以找到的第一个文件为准，不再向下尝试。  
+与config.ini类似，为javdb数字后缀.json提供路径搜索次序，按以下次序查找文件，以找到的第一个文件为准，不再向下尝试。  
 ```
-./javdb9.json
-~/javdb9.json
-~/.avdc/javdb9.json
-~/.local/share/avdc/javdb9.json
+./javdb数字后缀.json
+~/javdb数字后缀.json
+~/.avdc/javdb数字后缀.json
+~/.local/share/avdc/javdb数字后缀.json
 ```
+* 例：javdb33.json
 * 关于更多cookies登录相关点[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/483)
 
 # 拖动法
