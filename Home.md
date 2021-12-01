@@ -76,12 +76,13 @@ transalte_to_sc = 1
 1为开启  
 0为关闭
 
-### javdb演员获取
+### 演员性别抓取
 ```
 [common]
 ;actor_gender value: female(♀) or male(♂) or both(♀ ♂) or all(♀ ♂ ⚧) 
 actor_gender=female
 ```  
+* 目前仅支持javdb  
 female 女  
 male 男  
 both 男+女  
