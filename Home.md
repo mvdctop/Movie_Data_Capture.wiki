@@ -533,7 +533,9 @@ config.ini默认与程序同一目录
 
 # javdb-cookies操作
 ### cookies提取简单操作
-[下载](https://github.com/yoshiko2/db_cookies/releases/tag/0.1)后放在AVDC主程序同一目录下，在chrome手动登录javdb网站后（一定要勾选保持七天登录状态  javdb域名需包含config.ini中[javdb]sites字段的后缀（如https://***db34.com  运行程序即可提取cookies
+* [下载](https://github.com/yoshiko2/db_cookies/releases/tag/0.1)后放在AVDC主程序同一目录下，在chrome手动登录javdb网站后（一定要勾选保持七天登录状态  
+* javdb域名需包含config.ini中[javdb]sites字段的后缀（如https://***db34.com)  
+* 运行程序即可提取cookies
 ### cookies提取高级操作
 支持通过Chrome浏览器访问javdb网站，并且进行用户登录后，获取仅用户登录时才能访问的页面信息，示例番号：FC2-735670 https://javdb网站/v/vO8Mn
 在EXE执行文件的当前目录(与config.ini相同目录)建立cookies文件`javdb数字后缀.json`，内容如下（以下各字段的数值部分数据为虚构，请按自己账户的真实登录数据填写）：
