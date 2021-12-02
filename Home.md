@@ -422,7 +422,7 @@ vars=actor,director,label,outline,series,studio,tag,title
 sites=33,34
 ```
 * 设置最新的javdb域名后缀
-* javdb更多用法请[这里](#javdb-cookies相关)
+* javdb需登录的抓取请阅读[这里](#javdb-cookies操作)
 
 # 运行参数
 ## 覆盖配置文件
