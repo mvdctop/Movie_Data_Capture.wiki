@@ -150,7 +150,7 @@ download_only_missing_images=1
 ## 网络设置 
 
 ### 手动代理设置
-
+设置全局代理或者在墙外可忽略代理设置
 ```
 [proxy]
 switch=0
