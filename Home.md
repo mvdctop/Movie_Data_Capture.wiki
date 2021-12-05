@@ -7,7 +7,7 @@
 **设置全局代理或墙外可忽略上述代理设置**
 3. 把软件拉到和电影的同一目录
 4. 运行软件等待完成
-5. 把 导出文件夹 导入至 Kodi, Emby, Jellyfin, Plex 中。
+5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹
 * emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
 * PLEX要安装插件：XBMC nfo Movies Importer
 
