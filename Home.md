@@ -10,8 +10,8 @@
 3. 把软件拉到和电影的同一目录<br>
 
 4. 运行软件等待完成
-> Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
-> Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
+> * Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
+> * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
 
 5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
 
