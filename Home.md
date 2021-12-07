@@ -2,12 +2,20 @@
 
 
 # 快速开始:
-1. 下载[可执行程序](https://github.com/yoshiko2/AV_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)
-2. [**代理设置**](#手动代理设置)(墙内用户) | [本地代理连接教程](https://gwokshingcheung.blogspot.com/2018/05/ss.html) [教程2](https://www.quchao.net/ShadowsocksR.html#%E9%80%89%E9%A1%B9%E8%AE%BE%E7%BD%AE) [教程3](https://ssr.tools/116)   
-**设置全局代理或墙外可忽略上述代理设置**
-3. 把软件拉到和电影的同一目录
+1. 下载[可执行程序](https://github.com/yoshiko2/AV_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
+
+2. [**代理设置**](#手动代理设置)(墙内用户) | [本地代理连接教程](https://gwokshingcheung.blogspot.com/2018/05/ss.html) [教程2](https://www.quchao.net/ShadowsocksR.html#%E9%80%89%E9%A1%B9%E8%AE%BE%E7%BD%AE) [教程3](https://ssr.tools/116)<br>
+
+> 设置全局代理或墙外可忽略上述代理设置
+3. 把软件拉到和电影的同一目录<br>
+
 4. 运行软件等待完成
-5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹
+> Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
+> Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
+
+5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
+
+------
 * emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
 * PLEX要安装插件：XBMC nfo Movies Importer
 
