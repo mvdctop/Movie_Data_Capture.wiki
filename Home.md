@@ -34,7 +34,7 @@ main_mode=1
 
 ### 设置成功输出目录和失败输出目录
 ```
-success_output_folder=JAV_outputd
+success_output_folder=output
 failed_output_folder=failed
 ```
 
@@ -228,11 +228,11 @@ website=javbus,javdb,fanza,xcity,mgstage,fc2,avsox,jav321
 ```
 [escape]  
 literals=\  
-folders=failed,JAV_output
+folders=failed,output
 ```
 
 ```literals=``` 标题指定字符删除，例如```iterals=\()```，则删除标题中```\()```字符  
-```folders=``` 指定目录，例如```folders=failed,JAV_output```，多目录刮削时跳过failed,JAV_output  
+```folders=``` 指定目录，例如```folders=failed,output```，多目录刮削时跳过failed,output  
 
 ---
 
@@ -486,9 +486,9 @@ Movie_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 
 字幕文件前缀必须与影片文件前缀一致，才可以使用该功能
 
-* 关于```FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'JAV_output''```   
+* 关于```FileNotFoundError: [WinError 3] 系统找不到指定的路径。: 'output''```   
 
-在软件所在文件夹下新建 JAV_output 文件夹，可能是你没有把软件拉到和电影的同一目录
+在软件所在文件夹下新建 output 文件夹，可能是你没有把软件拉到和电影的同一目录
 
 * 关于连接拒绝的错误  
 
@@ -564,9 +564,9 @@ config.ini默认与程序同一目录
 针对格式比较奇葩的番号  
 影片放在和程序同一目录下，拖动至```Movie_Data_Capture.exe```，即可完成刮削和整理
 
-* 软件会自动把元数据获取成功的电影移动到 JAV_output 文件夹中，根据演员分类，失败的电影移动到failed文件夹中。
+* 软件会自动把元数据获取成功的电影移动到 output 文件夹中，根据演员分类，失败的电影移动到failed文件夹中。
 
-* 把JAV_output文件夹导入到 Emby, Kodi中，等待元数据刷新，完成
+* 把output文件夹导入到 Emby, Kodi中，等待元数据刷新，完成
 
 # NAS的食用方式
 Windows，MacOS ``映射网络驱动器``放置程序后使用  
