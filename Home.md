@@ -2,7 +2,7 @@
 
 
 # 快速开始:
-1. 下载[可执行程序](https://github.com/yoshiko2/AV_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
+1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
 
 2. [**代理设置**](#手动代理设置)(墙内用户)
 
@@ -330,7 +330,7 @@ values=title,outline
 [transalte]
 service_site=translate.google.cn
 ```
-谷歌翻译站点，请参考[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/599)
+谷歌翻译站点，请参考[这里](https://github.com/yoshiko2/Movie_Data_Capture/pull/599)
 
 ---
 
@@ -425,7 +425,7 @@ sites=33,34
 # 运行参数
 ## 覆盖配置文件
 以下运行参数均为可选参数
-- `--help`输出的帮助信息末尾，以及avdc每次启动后的提示信息中，都将显示目前正在使用的配置文件完全路径，以避免无任何信息反馈的黑箱操作。
+- `--help`输出的帮助信息末尾，以及mdc每次启动后的提示信息中，都将显示目前正在使用的配置文件完全路径，以避免无任何信息反馈的黑箱操作。
 - `-m 数字`或`--main-mode 数字`，覆盖配置文件中[common]小节中的main_mode。
 - `-d 数字`或`--nfo-skip-days 数字`，覆盖配置文件中[common]小节中的nfo_skip_days。最近N天内被修改过.nfo的电影将被跳过，为0则不跳过任何文件，配合`-c`增量处理时使用，可以分多次处理完几千个文件。
 - `-c 数字`或`--stop-counter 数字`，覆盖配置文件中[common]小节中的stop_counter。用来限制本次运行处理电影的个数，-c1只处理一个电影文件即退出。
@@ -437,19 +437,19 @@ sites=33,34
 `-n`或`--number`   
 如果遇到番号比较奇葩的影片，同时存在于可刮削的网站，可用输入以下
 ```
-AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
+Movie_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 ```
 单次运行仅能处理一部影片  
 ## 刮削其他目录的影片
 ```-p```  
 ```
-./AV_Data_Capture -p /mnt/cache/
+./Movie_Data_Capture -p /mnt/cache/
 ```
 可使用相对/绝对路径
 ## 文件名及路径查询过滤
 ```-q```  
-```AV_Data_Capture -q``` '波多野' 只刮削或整理文件完全路径中包含波多野三个字的视频文件。  
-```AV_Data_Capture -q '\.iso$|\.ts$'``` 后缀是.iso或者.ts的视频文件才加入处理清单。  
+```Movie_Data_Capture -q``` '波多野' 只刮削或整理文件完全路径中包含波多野三个字的视频文件。  
+```Movie_Data_Capture -q '\.iso$|\.ts$'``` 后缀是.iso或者.ts的视频文件才加入处理清单。  
 
 # 多集影片处理
 **建议使用视频合并合并为一个视频文件**
@@ -464,7 +464,7 @@ AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 
 ## 中文字幕处理
 
-运行 ```AV_Data_capture.py/.exe```
+运行 ```Movie_Data_capture.py/.exe```
 
 当文件名包含:
 中文，字幕，-c., -C., 处理元数据时会加上**中文字幕**标签  
@@ -475,7 +475,7 @@ AV_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 
 * 关于软件打开就闪退  
 
-可以打开cmd命令提示符，把 ```AV_Data_capture.py/.exe```拖进cmd窗口回车运行，查看错误，出现的错误信息**依据以下条目解决**
+可以打开cmd命令提示符，把 ```Movie_Data_capture.py/.exe```拖进cmd窗口回车运行，查看错误，出现的错误信息**依据以下条目解决**
 
 * 关于 ```Updata_check``` 和 ```JSON``` 相关的错误  
 
@@ -521,17 +521,17 @@ config.ini默认与程序同一目录
 对于多位置刮削，config.ini必须在当前路径太不方便了，先改为依次尝试如下路径，以找到的第一个为准，后续不再尝试。
 ```
 ./config.ini
-~/avdc.ini
-~/.avdc.ini
-~/.avdc/config.ini
-~/.config/avdc/config.ini
+~/mdc.ini
+~/.mdc.ini
+~/.mdc/config.ini
+~/.config/mdc/config.ini
 ```
 这里的～路径符号在*nix中代表$HOME目录，在Windows中代表%USERPROFILE%目录。
 各人可按自己使用喜好和隐私要求，选择配置文件放置位置。
 
 # javdb-cookies操作
 ### cookies提取简单操作
-* [下载](https://github.com/yoshiko2/db_cookies/releases/tag/0.1)后放在AVDC主程序同一目录下，在chrome手动登录javdb网站后（一定要勾选保持七天登录状态)  
+* [下载](https://github.com/yoshiko2/db_cookies/releases/tag/0.1)后放在mdc主程序同一目录下，在chrome手动登录javdb网站后（一定要勾选保持七天登录状态)  
 * 浏览器登入的javdb域名需包含config.ini中[javdb]sites字段的后缀（如https://***db33.com)  
 * 运行程序即可提取cookies
 ### cookies提取高级操作
@@ -554,15 +554,15 @@ config.ini默认与程序同一目录
 ```
 ./javdb数字后缀.json
 ~/javdb数字后缀.json
-~/.avdc/javdb数字后缀.json
-~/.local/share/avdc/javdb数字后缀.json
+~/.mdc/javdb数字后缀.json
+~/.local/share/mdc/javdb数字后缀.json
 ```
 * 例：javdb33.json
-* 关于更多cookies登录相关点[这里](https://github.com/yoshiko2/AV_Data_Capture/pull/483)
+* 关于更多cookies登录相关点[这里](https://github.com/yoshiko2/Movie_Data_Capture/pull/483)
 
 # 拖动法
 针对格式比较奇葩的番号  
-影片放在和程序同一目录下，拖动至```AV_Data_Capture.exe```，即可完成刮削和整理
+影片放在和程序同一目录下，拖动至```Movie_Data_Capture.exe```，即可完成刮削和整理
 
 * 软件会自动把元数据获取成功的电影移动到 JAV_output 文件夹中，根据演员分类，失败的电影移动到failed文件夹中。
 
@@ -601,7 +601,7 @@ https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 ### 接活 业务范围：
 ✅ 爬虫/程序   
 ✅ 业界领先的专业JAV挂削/管理方案提供商  
-✅ 定制化AVDC  
+✅ 定制化MDC  
 ### 联系方式：
 * [作者Telegram](https://t.me/yoshiko2)
 * email : yoshiko2.dev@gmail.com
