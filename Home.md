@@ -2,14 +2,14 @@
 
 
 # 快速开始:
-1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
+### 1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
 
-2. [**代理设置**](#手动代理设置)(墙内用户)
+### 2. [**代理设置**](#手动代理设置)(墙内用户)
 
 > 设置全局代理或墙外可忽略上述代理设置
-3. 把软件拉到和电影的同一目录  
+### 3. 把软件拉到和电影的同一目录  
 
-4. 影片命名规则：
+### 4. 影片命名规则：
 * 普通影片：`ipx-xxx.mp4`
 * DMM/FANZA：`kawd00969.mp4`
 * FC2：`FC2-xxxxx.mp4`
@@ -20,11 +20,11 @@
 * 流出：`ipx-xxx-流出.mp4`
 * 无码破解：`ipx-xxx-hack.mp4`
 
-4. 运行软件等待完成
+### 5. 运行软件等待完成
 > * Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
 > * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
 
-5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
+###  6. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
 
 ------
 * emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
