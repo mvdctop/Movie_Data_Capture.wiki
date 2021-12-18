@@ -7,7 +7,18 @@
 2. [**代理设置**](#手动代理设置)(墙内用户)
 
 > 设置全局代理或墙外可忽略上述代理设置
-3. 把软件拉到和电影的同一目录<br>
+3. 把软件拉到和电影的同一目录  
+
+4. 影片命名规则：
+* 普通影片：`ipx-xxx.mp4`
+* DMM/FANZA：`kawd00969.mp4`
+* FC2：`FC2-xxxxx.mp4`
+
+
+* 带中文字幕：`ipx-xxx-C.mp4`
+* 分集：`ipx-xxx-CD1.mp4 ipx-xxx-CD2.mp4`
+* 流出：`ipx-xxx-流出.mp4`
+* 无码破解：`ipx-xxx-hack.mp4`
 
 4. 运行软件等待完成
 > * Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
