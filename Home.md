@@ -50,19 +50,20 @@ failed_output_folder=failed
 ```
 
 
-### 软链接
+### 软/硬链接
 方便PT下载完既想刮削又想继续上传的仓鼠党同志
-```
+```ini
 [common]
-soft_link=0
+link_mode=2
 ```
-0为关闭  
-1为开启软链接模式  
-2移走文件后，在原来位置增加一个可追溯的软链接，指向文件新位置 (实验性功能)  
+命令行开关：-L --link-mode 
+0:移动文件 
+1:建立软链接  
+2:先尝试建立硬链接，无法建立硬链接（跨盘符，跨卷，网络路径等情况）再建立软链接   
 
 
 ### 移动失败刮削文件至失败输出文件夹
-```
+```ini
 [common]
 failed_move=1
 ```
@@ -71,7 +72,7 @@ failed_move=1
 
 
 ### 自动退出
-```
+```ini
 [common]
 auto_exit=0
 ```
@@ -80,7 +81,7 @@ auto_exit=0
 
 
 ### 影片标签翻译至简体中文
-```
+```ini
 [common]
 transalte_to_sc = 1
 ```
@@ -88,7 +89,7 @@ transalte_to_sc = 1
 0为关闭
 
 ### 演员性别抓取
-```
+```ini
 [common]
 ;actor_gender value: female(♀) or male(♂) or both(♀ ♂) or all(♀ ♂ ⚧) 
 actor_gender=female
@@ -100,7 +101,7 @@ both 男+女
 all 男+女+跨性别
 
 ### 日志
-```
+```ini
 [common]
 ; 跳过最近(默认:30)天新修改过的.NFO，可避免整理模式(main_mode=3)和软连接(soft_link=0)时
 ; 反复刮削靠前的视频文件，0为处理所有视频文件
@@ -139,13 +140,13 @@ win+R打开运行输入``%USERPROFILE%\.avlogs``回车
 `rm -rf ~/.avlogs && touch ~/.avlogs`
 
 ### 刮削失败文件开关
-```
+```ini
 [common]
 ignore_failed_list=0
 ```
 
 ### 下载已刮削影片缺失信息
-```
+```ini
 [common]
 download_only_missing_images=1
 ```
@@ -160,7 +161,7 @@ download_only_missing_images=1
 
 ## 网络设置 
 ### 手动代理设置
-```
+```ini
 [proxy]
 switch=0
 ```
@@ -168,13 +169,13 @@ switch=0
 * 在网关设置代理或**全局代理**的用户直接关闭  
 * 开启时下文proxy需输入本地代理地址和端口  
 
-```
+```ini
 [proxy]
 type=http
 ```
 代理类型 http或socks5
 
-```
+```ini
 [proxy]
 proxy=127.0.0.1:1081  
 ```
@@ -186,7 +187,7 @@ proxy=127.0.0.1:1081
 
 
 ### 连接超时重试设置
-```
+```ini
 [proxy]
 timeout=10  
 ```
@@ -194,21 +195,21 @@ timeout=10
 
 
 ### 连接重试次数设置
-```
+```ini
 [proxy]
 retry=3  
 ```
 3即为重试次数
 
 ### 本地代理证书（可选高级）
-```
+```ini
 [proxy]
 cacert_file=
 ```
 代理证书绝对或相对路径
 
 ### 单影片多线程刮削
-```
+```ini
 [proxy]
 multi_threading=1
 ```
@@ -217,7 +218,7 @@ multi_threading=1
 ---
 
 ## 检查更新开关
-```
+```ini
 [update]  
 update_check=1  
 ```
@@ -226,7 +227,7 @@ update_check=1
 ---
 
 ## 刮削网站优先级
-```
+```ini
 [priority]
 website=javbus,javdb,fanza,xcity,mgstage,fc2,avsox,jav321
 ```
@@ -236,7 +237,7 @@ website=javbus,javdb,fanza,xcity,mgstage,fc2,avsox,jav321
 
 
 ## 排除指定字符和目录
-```
+```ini
 [escape]  
 literals=\  
 folders=failed,output
@@ -249,7 +250,7 @@ folders=failed,output
 
 
 ## 调试模式
-```
+```ini
 [debug_mode]
 switch=1  
 ```
@@ -259,7 +260,7 @@ switch=1
 ---
 
 ## 设置自定义目录和影片重命名规则，标题最长字符数设置
-```
+```ini
 [Name_Rule]
 location_rule=actor+'/'+number
 naming_rule=number+'-'+title
@@ -268,7 +269,7 @@ max_title_len = 50
 已有默认配置
 
 ### 命名参数
-```
+```ini
 title = 片名
 original_title = 原生片名（未翻译片名）
 actor = 演员
@@ -303,7 +304,7 @@ series = 系列
 ---
 
 ## 更新开关
-```
+```ini
 [update]
 update_check=1
 ```  
@@ -312,32 +313,32 @@ update_check=1
 1为开，0为关
 
 ## 机器翻译
-```
+```ini
 [transalte]
 switch=0
 ```  
 1为开，0为关
-```
+```ini
 [transalte]
 engine=google-free
 ```  
 翻译引擎 可选```google-free```和```azure```
-```
+```ini
 [transalte]
 key=
 ```  
 azure翻译密钥，仅供翻译引擎选择azure时使用
-```
+```ini
 [transalte]
 delay=1
 ```
 翻译延迟（秒），强烈建议设置为1及以上，以免触发反爬
-```
+```ini
 [transalte]
 values=title,outline
 ```
 要翻译的元数据类型
-```
+```ini
 [transalte]
 service_site=translate.google.cn
 ```
@@ -347,21 +348,21 @@ service_site=translate.google.cn
 
 
 ## 预告片
-```
+```ini
 [trailer]
 switch=0
 ```  
 ---
 
 ## 无码后缀
-```
+```ini
 [uncensored]
 uncensored_prefix=S2M,BT,LAF,SMD
 ```  
 ---
 
 ## 文件类型
-```
+```ini
 [media]
 media_type=.mp4,.avi,.rmvb,.wmv,.mov,.mkv,.flv,.ts,.webm,.iso
 ```
@@ -374,7 +375,7 @@ sub_type=.smi,.srt,.idx,.sub,.sup,.psb,.ssa,.ass,.txt,.usf,.xss,.ssf,.rt,.lrc,.s
 ---
 
 ## 水印
-```
+```ini
 [watermark]
 switch=1
 water=2
@@ -384,7 +385,7 @@ water=2
 ---
 
 ## 剧照
-```
+```ini
 [extrafanart]
 switch=0
 extrafanart_folder=extrafanart
@@ -395,7 +396,7 @@ parallel_download=5
 * parallel_download=5 多线程下载队列数  0则关闭多线程 过多则容易导致封IP
 
 ## 剧情简介
-```
+```ini
 [storyline]
 site=1:avno1,4:airavwiki
 censored_site=2:airav,5:xcity,6:amazon
@@ -416,7 +417,7 @@ xcity和amazon是日语的，由于amazon商城没有番号信息，选中对应
 ---
 
 ## 简/繁中文输出
-```
+```ini
 [cc_convert]
 mode=1
 vars=actor,director,label,outline,series,studio,tag,title
@@ -426,7 +427,7 @@ vars=actor,director,label,outline,series,studio,tag,title
 ---
 
 ## javdb域名
-```
+```ini
 [javdb]
 sites=33,34
 ```
