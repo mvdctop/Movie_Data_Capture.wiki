@@ -13,7 +13,7 @@
 * 普通影片：`ipx-xxx.mp4`
 * DMM/FANZA：`kawd00969.mp4`
 * FC2：`FC2-xxxxx.mp4`
-
+* DLsite：`VJxxxxxx.mp4` `RJxxxxxx.mp4`  
 
 * 带中文字幕：`ipx-xxx-C.mp4`
 * 分集：`ipx-xxx-CD1.mp4 ipx-xxx-CD2.mp4`
