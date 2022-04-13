@@ -464,10 +464,6 @@ aspect_ratio=2.12
 `locations_model=` hog:方向梯度直方图(不太准确，速度快) cnn:深度学习模型(准确，需要GPU/CUDA,速度慢)
 `uncensored_only=` 在不关闭人脸识别的前提下，可选择只对无码封面进行人脸识别，有码封面直接截取右半部分。
 `aways_imagecut=` 模式3更新影片元数据例如用户评分的同时，新增可选项可以强制进行封面裁剪（含人脸识别）来更新封面图片，以及用裁剪封面（含人脸识别）来覆盖网站下载的低像素小封面。
-```ini
-; 人脸识别 locations_model=hog:方向梯度直方图(不太准确，速度快) cnn:深度学习模型(准确，需要GPU/CUDA,速度慢)
-; uncensored_only=0:对全部封面进行人脸识别 1:只识别无码封面，有码封面直接切右半部分
-; aways_imagecut=0:按各网站默认行为 1:总是裁剪封面，开启此项将无视[common]download_only_missing_images=1总是覆盖封面
 
 
 # 运行参数
