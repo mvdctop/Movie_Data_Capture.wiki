@@ -483,7 +483,6 @@ True
 ![c](https://user-images.githubusercontent.com/30518126/163758981-2a414040-6272-4765-95e3-07ce0de9d804.png)
 
 # 运行参数
-## 覆盖配置文件
 以下运行参数均为可选参数
 - `--help`输出的帮助信息末尾，以及mdc每次启动后的提示信息中，都将显示目前正在使用的配置文件完全路径，以避免无任何信息反馈的黑箱操作。
 - `-m 数字`或`--main-mode 数字`，覆盖配置文件中[common]小节中的main_mode。
@@ -492,6 +491,45 @@ True
 - `-i`或`--ignore-failed-list`，覆盖配置文件中[common]小节中的ignore_failed_list。使用此参数会忽略failed_list.txt列表，被记录为失败后的文件也将再此重试。
 - `-g`或`--debug`，覆盖配置文件中[debug_mode]小节中的switch，使用此参数时等同于设置了[debug_mode]小节中的switch=1，有时用参数比修改ini文件更加方便快捷。
 - `-z`或`--zero-operation`，零操作功能，使用此参数时，程序不会进行任何真实的刮削操作，而是“假装”执行一遍整个削刮任务，可以用此参数预览一下接下来将处理的全部电影是否是自己需要的，及被识别出的number是否正确，结合`-q`参数可以缩小查询范围。
+- `-D` `--download-images` 总是下载图片开关，运行时设置此参数将覆盖`[common]download_only_missing_images=`配置项的值为0
+- `-w` `--website`参数，使用将覆盖配置文件中的`website=`
+
+## 手动指定番号
+`-n`或`--number`   
+如果遇到番号比较奇葩的影片，同时存在于可刮削的网站，可用输入以下
+```
+Movie_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
+```
+单次运行仅能处理一部影片  
+## 刮削其他目录的影片
+```-p```  
+```
+./Movie_Data_Capture -p /mnt/cache/
+```
+可使用相对/绝对路径
+## 文件名及路径查询过滤
+```-q```  
+```Movie_Data_Capture -q``` '波多野' 只刮削或整理文件完全路径中包含波多野三个字的视频文件。  
+```Movie_Data_Capture -q '\.iso$|\.ts$'``` 后缀是.iso或者.ts的视频文件才加入处理清单。  
+
+
+## 不联网批量封面剪裁和打水印
+仅在模式3生效，可选人脸识别
+`-N` `--no-network-operation` 
+应用此参数会忽略 `-R -c` 参数，并自动设置配置`[face]` `aways_imagecut=1`。
+带此参数运行在模式3时，将不进行联网请求影片元数据以及下载图片，仅仅用已经下载的图片进行封面裁剪（可选人脸识别）以及打水印这两道工序。
+实测对硬盘中指定目录树下的影片执行一遍，4734部影片仅用时6分12秒，极大提高了封面重新制作和重新打水印的效率。
+
+命令行运行实例：
+* `mdc.exe -Nm3 -d0 -p J:/jav` 对影片库中全部影片进行一次不联网批量执行
+* `mdc.exe -Nm3 -d0 -p J:/jav -q 'heyzo-09'` 仅对文件名包含heyzo-09执行
+* `mdc.exe -Nm3 -d15 -p J:/jav` 排除.nfo最近15天有改动的所有影片，只处理更旧的
+* `mdc.exe -Nm3 -d0 -p J:/jav -q '\d{6}-\d{3}'` 仅处理加勒比系列
+* `mdc.exe -Nm3 -d0 -p J:/jav -q 'n\d{4}\.'` 仅处理东京热nXXXX系列
+
+如果不熟悉查询条件，可以结合-z参数先假装执行，确认运行结果是自己需要的，再去掉-z执行真实操作。
+* `mdc.exe -Nm3 -d0 -p J:/jav -q 'snis-\d+' -z` 先列出将处理的全部结果，并不执行
+* `mdc.exe -Nm3 -d0 -p J:/jav -q 'snis-\d+'` 确认后去掉-z执行批量不联网操作
 
 ## 配置文件参数覆盖
 > `-C` `--config-override`
@@ -589,24 +627,6 @@ mdc.exe -gNm3 -C 'face:locations_model='
 [!]Conig overide value '' is empty! cmd='face:locations_model='
 [!]Set config override [face]locations_model=  by cmd='face:locations_model='
 ```
-
-## 手动指定番号
-`-n`或`--number`   
-如果遇到番号比较奇葩的影片，同时存在于可刮削的网站，可用输入以下
-```
-Movie_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
-```
-单次运行仅能处理一部影片  
-## 刮削其他目录的影片
-```-p```  
-```
-./Movie_Data_Capture -p /mnt/cache/
-```
-可使用相对/绝对路径
-## 文件名及路径查询过滤
-```-q```  
-```Movie_Data_Capture -q``` '波多野' 只刮削或整理文件完全路径中包含波多野三个字的视频文件。  
-```Movie_Data_Capture -q '\.iso$|\.ts$'``` 后缀是.iso或者.ts的视频文件才加入处理清单。  
 
 # 多集影片处理
 **建议使用视频合并合并为一个视频文件**
