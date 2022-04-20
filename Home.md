@@ -15,10 +15,15 @@
 * FC2：`FC2-xxxxx.mp4`
 * DLsite：`VJxxxxxx.mp4` `RJxxxxxx.mp4`  
 
-* 带中文字幕：`ipx-xxx-C.mp4`
 * 分集：`ipx-xxx-CD1.mp4 ipx-xxx-CD2.mp4`
 * 流出：`ipx-xxx-流出.mp4`
 * 无码破解：`ipx-xxx-hack.mp4`
+
+硬字幕实例和与-CDn的各种组合：
+* `xxx-xxxch.mp4` `ipx-xxx-C.mp4` 硬字幕命名
+* `xxx-xxxCH-CD2.mp4` ch后可加CDn
+* `xxx-xxx-Cd3-C.mp4` CDn后可加-C
+* `xxx-xxx-C-cD4.mp4` cD1 Cd1 cd1 CD1 最终生成.nfo时统一为大写CD1
 
 ### 5. 运行软件等待完成
 > * Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
