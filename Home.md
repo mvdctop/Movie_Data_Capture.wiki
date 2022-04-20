@@ -464,8 +464,23 @@ aspect_ratio=2.12
 ```
 `locations_model=` hog:方向梯度直方图(不太准确，速度快) cnn:深度学习模型(准确，需要GPU/CUDA,速度慢)
 `uncensored_only=` 在不关闭人脸识别的前提下，可选择只对无码封面进行人脸识别，有码封面直接截取右半部分。
-`aways_imagecut=` 模式3更新影片元数据例如用户评分的同时，新增可选项可以强制进行封面裁剪（含人脸识别）来更新封面图片，以及用裁剪封面（含人脸识别）来覆盖网站下载的低像素小封面。
+`aways_imagecut=` 模式3更新影片元数据例如用户评分的同时，新增可选项可以强制进行封面裁剪（含人脸识别）来更新封面图片，以及用裁剪封面（含人脸识别）来覆盖网站下载的低像素小封面。  
 
+以CPU方式跑cnn模型，准确率高然而速度慢于hog。
+以CUDA方式跑cnn模型速度很快，但需要nvidia显卡硬件，且dlib模块需要手动编译安装，pip3默认安装的dlib无法开启CUDA GPU加速。
+dlib是否开启CUDA的检测命令
+```powershell
+PS Z:\> python -c "import dlib;print(dlib.DLIB_USE_CUDA);print(dlib.cuda.get_num_devices());print(dlib.__version__)"
+True
+1
+19.23.99
+```
+测试结果来自@lededev：
+> i9 12900K GeForce RTX 3080TI硬件环境下处理2468部影片，cnn方式用时2分37秒。  
+
+命令行：`mdc.exe -Nm3 -Cf:l=cnn -p j:/jav -o J:/log -d0`
+用cnn人脸检测算法处理4617部影片，用时4分51秒，性能瓶颈可能在机械硬盘的读写。
+![c](https://user-images.githubusercontent.com/30518126/163758981-2a414040-6272-4765-95e3-07ce0de9d804.png)
 
 # 运行参数
 ## 覆盖配置文件
