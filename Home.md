@@ -493,6 +493,103 @@ True
 - `-g`或`--debug`，覆盖配置文件中[debug_mode]小节中的switch，使用此参数时等同于设置了[debug_mode]小节中的switch=1，有时用参数比修改ini文件更加方便快捷。
 - `-z`或`--zero-operation`，零操作功能，使用此参数时，程序不会进行任何真实的刮削操作，而是“假装”执行一遍整个削刮任务，可以用此参数预览一下接下来将处理的全部电影是否是自己需要的，及被识别出的number是否正确，结合`-q`参数可以缩小查询范围。
 
+## 配置文件参数覆盖
+> `-C` `--config-override`
+### 配置覆盖串语法
+`小节名:键名=值[;[小节名:]键名=值][;[小节名:]键名+=值]`  多个键用分号分隔 名称可省略部分尾部字符 值可以为空 方括号中的内容为可选，语法并不包含方括号本身
+或者 `小节名:键名+=值[;[小节名:]键名=值][;[小节名:]键名+=值]` `+=`会在已有值的末尾追加内容，多个键的`=`和`+=`可以交叉出现
+例子: `'face:aspect_ratio=2;aways_imagecut=1;priority:website=javdb'` 由于用到了分号，需要用引号将命令串括起来
+小节名必须出现在开头至少一次，分号后可只出现`键名=值`，不再出现小节名，如果后续全部键名都属于同一个小节
+如果配置文件存在两个小节[proxy][priority]则
+pro可指代proxy
+pri可指代priority
+[face]小节下方有4个键名locations_model= uncensored_only= aways_imagecut= aspect_ratio=
+l,lo,loc,loca,locat,locati...直到locations_model完整名称都可以用来指代locations_model=键名
+u,un,unc...直到uncensored_only完整名称都可以用来指代uncensored_only=键名
+aw,awa...直到aways_imagecut完整名称都可以用来指代aways_imagecut=键名
+as,asp...直到aspect_ratio完整名称都可以用来指代aspect_ratio=键名
+a则因为二义性，不是合法的省略键名，将会报错退出
+
+### 之前版本没有的配置文件覆盖用法举例：
+修改[common]success_output_folder `-C common:success_output_folder=j:/jav` 最简 `-Cco:su=j:/jav`
+打开proxy `-C proxy:switch=1` 最简 `-Cpro:s=1`
+关闭水印 `-C watermark:switch=0` 最简 `-Cw:s=0`
+打开剧照下载，并且设置10个并行下载线程
+`-C 'extrafanart:switch=1;parallel_download=10'` 最简 `-C'ex:s=1;p=10'`
+打开机器翻译 `-C translate:switch=1` 最简 `-Ctran:sw=1`
+关闭人脸识别 `-C 'face:locations_model='` 最简 `-Cf:l=`
+临时增加刮削视频类型，注意在配置文件原有结果后面追加，需要用`+=`加号等号而不是`=`等号
+`mdc.exe -g -z -C 'media:media_type+=,.rm,.mpeg,.ram'`
+[!]Set config override [media]media_type=.mp4,.avi,.rmvb,.wmv,.mov,.mkv,.flv,.ts,.webm,.iso,.mpg,.m4v,.rm,.mpeg,.ram  by cmd='media:media_type+=,.rm,.mpeg,.ram'
+临时增加字幕文件类型后缀
+`mdc.exe -g -z -C 'm:s+=,.txt,.zm'`
+[!]Set config override [media]sub_type=.smi,.srt,.idx,.sub,.sup,.psb,.ssa,.ass,.usf,.xss,.ssf,.rt,.lrc,.sbv,.vtt,.ttml,.txt,.zm  by cmd='m:s+=,.txt,.zm'
+
+### 已有参数对应的`-C`用法举例：
+`-m 3` `--main-mode=3` 完整 `-C common:main_mode=3` 最简 `-Cco:mai=3`
+`-L 2` `--link-mode=2` 完整 `-C common:link_mode=2` 最简 `-Cco:l=2`
+`-p /jav` `--path /jav` 完整 `-C common:source_folder=/jav` 最简 `-Cco:so=/jav`
+`-a` `--auto-exit` 完整 `-C common:auto_exit=1` 最简 `-Cco:au=1`
+以上参数连续使用的语法：
+已有参数 `-m 3 -L 2 -p /jav -a` `--main-mode=3 --link-mode=2 --path /jav --auto-exit` `-am3 -L2 -p/jav`
+完整 `-C 'common:main_mode=3;link_mode=2;source_folder=/jav;auto_exit=1'` 注意因为分号的存在，需要用引号将命令串括起来
+最简 `-C'co:mai=3;l=2;so=/jav;au=1'`
+
+`-C`参数具有最高优先级，会覆盖配置文件和已有命令行参数，例如同时打开调试信息和关闭调试信息，将以-C中的设置为准，以下的运行结果将是关闭调试信息。
+```
+mdc.exe -C debug_mode:switch=0 -z -g
+[!]Set config override [debug_mode]switch=0  by cmd='debug_mode:switch=0'
+```
+main_mode最终是3，尽管还设置了`-m 1`
+```
+mdc.exe -C 'common:main_mode=3' -z -m 1 
+[+]Main Working mode ## 3: Scraping in analysis folder ## , nfo_skip_days=30
+```
+而`-C`参数内部多条相同键的优先级，则是靠后的将覆盖靠前的，也就是靠后的生效
+```
+mdc.exe -C 'debug_mode:switch=1;d:s=0' -z -g
+[!]Set config override [debug_mode]switch=1  by cmd='debug_mode:switch=1'
+[!]Set config override [debug_mode]switch=0  by cmd='d:s=0'
+```
+
+### 已有参数无法支持的某些功能：
+如果config.ini中设置了[common]auto_exit=1，那么之前版本无法用`-a`参数来覆盖配置文件设置为auto_exit=0，只能通过编辑config.ini来解决，而`-C`参数则对此进行了支持，无需修改配置文件。
+`-C common:auto_exit=0` 最简 `-Cco:au=0`
+
+如果名称/短名称不存在于当前版本配置文件语法中，将会报错退出，返回码2，例如：
+```
+mdc.exe -C section0:key1=0
+[-]Conig overide Section name 'section0' not found! cmd='section0:key1=0'
+mdc.exe -C common:goodbye=0
+[-]Conig overide Key name 'goodbye' not found! cmd='common:goodbye=0'
+```
+
+如果短名称具有二义性，将会报错指明重名的两个名称后退出，返回码2，例如：
+```
+mdc.exe -C c:m=3
+[-]Conig overide Section short name 'c' is not unique! dup1='common' dup2='cc_convert' cmd='c:m=3'
+mdc.exe -C co:m=3
+[-]Conig overide Key short name 'm' is not unique! dup1='main_mode' dup2='multi_threading' cmd='co:m=3'
+mdc.exe -C face:a=1
+[-]Conig overide Key short name 'a' is not unique! dup1='aways_imagecut' dup2='aspect_ratio' cmd='face:a=1'
+```
+其它将退出的错误，例如语法错误，节名或键名为空
+```
+mdc.exe -C m=1
+[-]Config override syntax incorrect. example: 'd:s=1' or 'debug_mode:switch=1'. cmd='m=1' all='m=1'
+mdc.exe -C ' : m =1'
+[-]Config override Section name '' is empty! cmd=': m =1'
+mdc.exe -C 'co :  =1'
+[-]Config override Key name '  ' is empty! cmd='co :  =1'
+
+```
+如果值为空，则将给出警告提示信息，并给键赋空值，继续运行。
+```
+mdc.exe -gNm3 -C 'face:locations_model='
+[!]Conig overide value '' is empty! cmd='face:locations_model='
+[!]Set config override [face]locations_model=  by cmd='face:locations_model='
+```
+
 ## 手动指定番号
 `-n`或`--number`   
 如果遇到番号比较奇葩的影片，同时存在于可刮削的网站，可用输入以下
