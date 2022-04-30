@@ -635,6 +635,25 @@ mdc.exe -gNm3 -C 'face:locations_model='
 [!]Set config override [face]locations_model=  by cmd='face:locations_model='
 ```
 
+## Jellyfin封面图文件名规则
+```ini
+[jellyfin]
+multi_part_fanart=0
+```
+兼容Jellyfin封面图文件名规则。将为多CD的封面图片生成与电影文件名除后缀外相同的文件名。
+例如：MCB3DBD-50-CD1.mp4 MCB3DBD-50-CD1-fanart.jpg MCB3DBD-50-CD1-poster.jpg等等。  
+
+此选项默认关闭，开启选项`multi_part_fanart=1`
+
+## KODI显示演员头像
+```ini
+[actor_photo]
+download_for_kodi=0
+```
+KODI用户可以选择开启得到更好体验  
+
+此选项默认关闭，开启选项`download_for_kodi=1`  
+
 # 多集影片处理
 **建议使用视频合并合并为一个视频文件**
 可以把多集电影按照集数后缀命名为类似  
