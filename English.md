@@ -799,14 +799,14 @@ https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 [donate.png](https://i.postimg.cc/qBmD1v9p/donate.png)](https://postimg.cc/SjMGskSP)
 ## Take up work 
 * Operations.
-✅ In-depth answers to questions about MDC CLI
-✅ Customization of this project
-✅ Crawler/Program 
-✅ DIY NAS/server/soft routing/shopping/installation
-✅ VPS MDC deployment
-✅ Linux/Windows Ops / MDC operation issues (except MacOS)
-✅ Industry leading professional local power hookup/management solution provider
-### Contact information.
+✅ In-depth answers to questions about MDC  
+✅ Customization of this project  
+✅ Crawler/Program   
+✅ DIY NAS/server/soft routing/shopping/installation  
+✅ VPS MDC deployment  
+✅ Linux/Windows Ops / MDC operation issues (except MacOS)  
+✅ Industry leading professional local power hookup/management solution provider  
+### Contact information.  
 * yoshiko2.dev@gmail.com
 ---
 * Docker image: [docker-mdc](https://github.com/VergilGao/docker-mdc)
