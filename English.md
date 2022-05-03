@@ -1,12 +1,11 @@
 # Quick start:
 ### 1. Download [executable](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest) or run the source code (advanced users/developers)<br>
 
-> Set a global proxy or outside the wall to ignore the above proxy settings
 ### 2. Pull the software to the same directory as the movie
 
-### 3. Movie naming rules:
-* Normal video: `ipx-xxx.mp4`
-* DMM/FANZA: `kawd00969.mp4`
+### 3. Naming Rules of Movie:
+* Normal JAV: `ipx-xxx.mp4`
+* DMM/FANZA cid: `kawd00969.mp4`
 * FC2: `FC2-xxxxx.mp4`
 * DLsite: `VJxxxxxx.mp4` `RJxxxxxx.mp4`
 * Gcolle: `gcolle-xxxxxx.mp4`
@@ -22,6 +21,7 @@ Examples of hard subtitles and various combinations with -CDn:
 * `xxx-xxx-C-cD4.mp4` cD1 Cd1 cd1 CD1 When the final .nfo is generated, it is unified to uppercase CD1
 
 ### 4. Run the software and wait for completion
+#### NOTICE!
 > * If Windows users want to run in ```cmd, powershell, windows-terminal```, please ```cd /d``` to the directory where the program is located and then run<br>
 > * Linux / MacOS / BSD users run in the terminal, please ```cd``` to the directory where the program is located and then run<br>
 
