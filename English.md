@@ -25,7 +25,7 @@ Examples of hard subtitles and various combinations with -CDn:
 > * If Windows users want to run in ```cmd, powershell, windows-terminal```, please ```cd /d``` to the directory where the program is located and then run<br>
 > * Linux / MacOS / BSD users run in the terminal, please ```cd``` to the directory where the program is located and then run<br>
 
-### 5. Can import output folders in Kodi, Emby, Jellyfin, Plex<br>
+### 5. Can import output folders in Kodi, Emby, Jellyfin, Plex. ENJOY!<br>
 
 ------
 * [gfriends](https://github.com/xinxin8816/gfriends) can be used to upload emby/jellyfin avatars
