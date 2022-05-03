@@ -511,8 +511,8 @@ Only one movie can be processed in a single run
 Relative/absolute paths can be used
 ## File name and path query filter
 ```-q```  
-```Movie_Data_Capture -q`` `` 'Hatano' Only scrape or collate video files with the three words Hatano in the file's full path.  
-```Movie_Data_Capture -q '\.iso$|\.ts$'`` Video files with .iso or .ts suffixes are only added to the processing list.  
+```Movie_Data_Capture -q``` 'Hatano' Only scrape or collate video files with the three words Hatano in the file's full path.  
+```Movie_Data_Capture -q '\.iso$|\.ts$'``` Video files with .iso or .ts suffixes are only added to the processing list.  
 
 
 ## Batch cover cropping and watermarking without networking
