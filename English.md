@@ -1,12 +1,10 @@
 # Quick start:
 ### 1. Download [executable](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest) or run the source code (advanced users/developers)<br>
 
-### 2. [**Proxy settings**](#Manual proxy settings) (in-wall users)
-
 > Set a global proxy or outside the wall to ignore the above proxy settings
-### 3. Pull the software to the same directory as the movie
+### 2. Pull the software to the same directory as the movie
 
-### 4. Movie naming rules:
+### 3. Movie naming rules:
 * Normal video: `ipx-xxx.mp4`
 * DMM/FANZA: `kawd00969.mp4`
 * FC2: `FC2-xxxxx.mp4`
@@ -23,11 +21,11 @@ Examples of hard subtitles and various combinations with -CDn:
 * `xxx-xxx-Cd3-C.mp4` can add -C after CDn
 * `xxx-xxx-C-cD4.mp4` cD1 Cd1 cd1 CD1 When the final .nfo is generated, it is unified to uppercase CD1
 
-### 5. Run the software and wait for completion
+### 4. Run the software and wait for completion
 > * If Windows users want to run in ```cmd, powershell, windows-terminal```, please ```cd /d``` to the directory where the program is located and then run<br>
 > * Linux / MacOS / BSD users run in the terminal, please ```cd``` to the directory where the program is located and then run<br>
 
-### 6. Can import output folders in Kodi, Emby, Jellyfin, Plex<br>
+### 5. Can import output folders in Kodi, Emby, Jellyfin, Plex<br>
 
 ------
 * [gfriends](https://github.com/xinxin8816/gfriends) can be used to upload emby/jellyfin avatars
