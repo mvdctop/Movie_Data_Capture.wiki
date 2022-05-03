@@ -1,40 +1,37 @@
-# **严禁**在墙内的社交平台宣传此项目
+# Quick start:
+### 1. Download [executable](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest) or run the source code (advanced users/developers)<br>
 
+### 2. [**Proxy settings**](#Manual proxy settings) (in-wall users)
 
-# 快速开始:
-### 1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
+> Set a global proxy or outside the wall to ignore the above proxy settings
+### 3. Pull the software to the same directory as the movie
 
-### 2. [**代理设置**](#手动代理设置)(墙内用户)
+### 4. Movie naming rules:
+* Normal video: `ipx-xxx.mp4`
+* DMM/FANZA: `kawd00969.mp4`
+* FC2: `FC2-xxxxx.mp4`
+* DLsite: `VJxxxxxx.mp4` `RJxxxxxx.mp4`
+* Gcolle: `gcolle-xxxxxx.mp4`
 
-> 设置全局代理或墙外可忽略上述代理设置
-### 3. 把软件拉到和电影的同一目录  
+* Diversity: `ipx-xxx-CD1.mp4 ipx-xxx-CD2.mp4`
+* Outgoing: `ipx-xxx-outgoing.mp4`
+* No code crack: `ipx-xxx-hack.mp4`
 
-### 4. 影片命名规则：
-* 普通影片：`ipx-xxx.mp4`
-* DMM/FANZA：`kawd00969.mp4`
-* FC2：`FC2-xxxxx.mp4`
-* DLsite：`VJxxxxxx.mp4` `RJxxxxxx.mp4`  
-* Gcolle：`gcolle-xxxxxx.mp4`
+Examples of hard subtitles and various combinations with -CDn:
+* `xxx-xxxch.mp4` `ipx-xxx-C.mp4` hard subtitle naming
+* `xxx-xxxCH-CD2.mp4` can add CDn after ch
+* `xxx-xxx-Cd3-C.mp4` can add -C after CDn
+* `xxx-xxx-C-cD4.mp4` cD1 Cd1 cd1 CD1 When the final .nfo is generated, it is unified to uppercase CD1
 
-* 分集：`ipx-xxx-CD1.mp4 ipx-xxx-CD2.mp4`
-* 流出：`ipx-xxx-流出.mp4`
-* 无码破解：`ipx-xxx-hack.mp4`
+### 5. Run the software and wait for completion
+> * If Windows users want to run in ```cmd, powershell, windows-terminal```, please ```cd /d``` to the directory where the program is located and then run<br>
+> * Linux / MacOS / BSD users run in the terminal, please ```cd``` to the directory where the program is located and then run<br>
 
-硬字幕实例和与-CDn的各种组合：
-* `xxx-xxxch.mp4` `ipx-xxx-C.mp4` 硬字幕命名
-* `xxx-xxxCH-CD2.mp4` ch后可加CDn
-* `xxx-xxx-Cd3-C.mp4` CDn后可加-C
-* `xxx-xxx-C-cD4.mp4` cD1 Cd1 cd1 CD1 最终生成.nfo时统一为大写CD1
-
-### 5. 运行软件等待完成
-> * Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
-> * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
-
-### 6. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
+### 6. Can import output folders in Kodi, Emby, Jellyfin, Plex<br>
 
 ------
-* emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
-* PLEX要安装插件：XBMC nfo Movies Importer
+* [gfriends](https://github.com/xinxin8816/gfriends) can be used to upload emby/jellyfin avatars
+* PLEX to install the plugin: XBMC nfo Movies Importer
 
 Please see the full documentation below for details
 
