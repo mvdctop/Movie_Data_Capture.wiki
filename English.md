@@ -798,7 +798,7 @@ https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 * USDT TRC-20 : `TCVvFxeMuHFaECVMiHrxWD9b5QGX8DVQNV`
 [donate.png](https://i.postimg.cc/qBmD1v9p/donate.png)](https://postimg.cc/SjMGskSP)
 ## Take up work 
-* Operations.
+* Operations.  
 ✅ In-depth answers to questions about MDC  
 ✅ Customization of this project  
 ✅ Crawler/Program   
