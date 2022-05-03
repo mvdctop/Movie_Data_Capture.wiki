@@ -796,8 +796,7 @@ https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 * Welcome to feed Feeding is the power of updates, and take time to maintain the project in a busy academic world
 ### I am a student, high cost of living in school, hope to get sponsorship support from people from all walks of life (suggested from 50 yuan)
 * USDT TRC-20 : `TCVvFxeMuHFaECVMiHrxWD9b5QGX8DVQNV`
-
-[! [donate.png](https://i.postimg.cc/qBmD1v9p/donate.png)](https://postimg.cc/SjMGskSP)
+[donate.png](https://i.postimg.cc/qBmD1v9p/donate.png)](https://postimg.cc/SjMGskSP)
 ## Take up work 
 * Operations.
 ✅ In-depth answers to questions about MDC CLI
