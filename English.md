@@ -806,9 +806,10 @@ https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
 ✅ VPS MDC deployment  
 ✅ Linux/Windows Ops / MDC operation issues (except MacOS)  
 ✅ Industry leading professional local power hookup/management solution provider  
-### Contact information.  
+### Contact：
 * yoshiko2.dev@gmail.com
+* [Telegram](https://t.me/yoshiko2)
 ---
-* Docker image: [docker-mdc](https://github.com/VergilGao/docker-mdc)
+* Docker Edition: [docker-mdc](https://github.com/VergilGao/docker-mdc)
 
 
