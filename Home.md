@@ -14,6 +14,7 @@
 * DMM/FANZA：`kawd00969.mp4`
 * FC2：`FC2-xxxxx.mp4`
 * DLsite：`VJxxxxxx.mp4` `RJxxxxxx.mp4`  
+* Getchu: `itemXXXXXX.mp4`
 * Gcolle：`gcolle-xxxxxx.mp4`
 
 * 分集：`ipx-xxx-CD1.mp4 ipx-xxx-CD2.mp4`
