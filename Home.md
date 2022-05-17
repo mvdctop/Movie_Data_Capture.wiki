@@ -792,9 +792,6 @@ pip install -r requirements.txt
 pip3 install -r requirements.txt
 ```
 
-# 讨论群
-https://t.me/joinchat/Sp_Ec-XNbUlLj4oV
-
 # 写在后面
 * **严禁**在中国大陆内的社交平台宣传此项目，在**相应圈子**讨论或者推荐即可  
 ## Donate / 投喂
