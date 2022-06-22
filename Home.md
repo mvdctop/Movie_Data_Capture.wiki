@@ -794,26 +794,3 @@ pip install -r requirements.txt
 ```
 pip3 install -r requirements.txt
 ```
-
-# 写在后面
-* **严禁**在中国大陆内的社交平台宣传此项目，在**相应圈子**讨论或者推荐即可  
-## Donate / 投喂
-* 维护开源项目是件困难的事情 
-* 欢迎投喂  投喂就是更新的力量，学业百忙中抽空维护项目
-### 本人是学生，上学生活费高昂，希望得到各界人士赞助支持（建议50元起）
-* USDT TRC-20 : `TCVvFxeMuHFaECVMiHrxWD9b5QGX8DVQNV`
-
-[![donate.png](https://i.postimg.cc/qBmD1v9p/donate.png)](https://postimg.cc/SjMGskSP)
-## 接活 
-* 业务范围：
-✅ MDC CLI有关问题深度解答
-✅ 本项目定制化
-✅ 爬虫/程序 
-✅ DIY NAS/服务器/软路由/选购/装机
-✅ VPS MDC部署
-✅ Linux/Windows 运维 / MDC运行问题（MacOS除外）
-✅ 业界领先的专业本地电源挂削/管理方案提供商
-### 联系方式：
-* yoshiko2.dev@gmail.com
----
-* Docker镜像: [docker-mdc](https://github.com/VergilGao/docker-mdc)
