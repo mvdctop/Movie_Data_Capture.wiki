@@ -505,6 +505,8 @@ True
 - `-z`或`--zero-operation`，零操作功能，使用此参数时，程序不会进行任何真实的刮削操作，而是“假装”执行一遍整个削刮任务，可以用此参数预览一下接下来将处理的全部电影是否是自己需要的，及被识别出的number是否正确，结合`-q`参数可以缩小查询范围。
 - `-D` `--download-images` 总是下载图片开关，运行时设置此参数将覆盖`[common]download_only_missing_images=`配置项的值为0
 - `-w` `--website`参数，使用将覆盖配置文件中的`website=`
+- `-ss` `--specified-source` 配合单文件刮削时，指定抓取源  `Movie_Data_Capture.exe xxx.mp4 -su "xxx"`
+- `-su` `--specified-url` 配合单文件刮削时，指定抓取url `Movie_Data_Capture.exe xxx.mp4 -su "http://xxx.xxx/xxxx"`
 
 ## 手动指定番号
 `-n`或`--number`   
@@ -532,7 +534,7 @@ Movie_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 带此参数运行在模式3时，将不进行联网请求影片元数据以及下载图片，仅仅用已经下载的图片进行封面裁剪（可选人脸识别）以及打水印这两道工序。
 实测对硬盘中指定目录树下的影片执行一遍，4734部影片仅用时6分12秒，极大提高了封面重新制作和重新打水印的效率。
 
-命令行运行实例：
+运行实例：
 * `mdc.exe -Nm3 -d0 -p J:/jav` 对影片库中全部影片进行一次不联网批量执行
 * `mdc.exe -Nm3 -d0 -p J:/jav -q 'heyzo-09'` 仅对文件名包含heyzo-09执行
 * `mdc.exe -Nm3 -d15 -p J:/jav` 排除.nfo最近15天有改动的所有影片，只处理更旧的
