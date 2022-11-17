@@ -526,25 +526,6 @@ Movie_Data_Capture xxxxxxxx.mp4 -n xxxxxxxx
 ```Movie_Data_Capture -q``` '波多野' 只刮削或整理文件完全路径中包含波多野三个字的视频文件。  
 ```Movie_Data_Capture -q '\.iso$|\.ts$'``` 后缀是.iso或者.ts的视频文件才加入处理清单。  
 
-
-## 不联网批量封面剪裁和打水印
-仅在模式3生效，可选人脸识别
-`-N` `--no-network-operation` 
-应用此参数会忽略 `-R -c` 参数，并自动设置配置`[face]` `aways_imagecut=1`。
-带此参数运行在模式3时，将不进行联网请求影片元数据以及下载图片，仅仅用已经下载的图片进行封面裁剪（可选人脸识别）以及打水印这两道工序。
-实测对硬盘中指定目录树下的影片执行一遍，4734部影片仅用时6分12秒，极大提高了封面重新制作和重新打水印的效率。
-
-运行实例：
-* `mdc.exe -Nm3 -d0 -p J:/jav` 对影片库中全部影片进行一次不联网批量执行
-* `mdc.exe -Nm3 -d0 -p J:/jav -q 'heyzo-09'` 仅对文件名包含heyzo-09执行
-* `mdc.exe -Nm3 -d15 -p J:/jav` 排除.nfo最近15天有改动的所有影片，只处理更旧的
-* `mdc.exe -Nm3 -d0 -p J:/jav -q '\d{6}-\d{3}'` 仅处理加勒比系列
-* `mdc.exe -Nm3 -d0 -p J:/jav -q 'n\d{4}\.'` 仅处理东京热nXXXX系列
-
-如果不熟悉查询条件，可以结合-z参数先假装执行，确认运行结果是自己需要的，再去掉-z执行真实操作。
-* `mdc.exe -Nm3 -d0 -p J:/jav -q 'snis-\d+' -z` 先列出将处理的全部结果，并不执行
-* `mdc.exe -Nm3 -d0 -p J:/jav -q 'snis-\d+'` 确认后去掉-z执行批量不联网操作
-
 ## 配置文件参数覆盖
 > `-C` `--config-override`
 ### 配置覆盖串语法
