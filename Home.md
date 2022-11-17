@@ -642,14 +642,6 @@ KODI用户可以选择开启得到更好体验
 
 此选项默认关闭，开启选项`download_for_kodi=1`  
 
-# 多集影片处理
-**建议使用视频合并合并为一个视频文件**
-可以把多集电影按照集数后缀命名为类似  
-```ssni-xxx-cd1.mp4```  
-```ssni-xxx-cd2.mp4```  
-```abp-xxx-CD1.mp4```  
-上述规则，只要含有```-CDn./-cdn.```类似命名规则，即可使用分集功能  
-
 # Docker部署
 前往[VergilGao](https://github.com/VergilGao/docker-avdc)的教程
 
