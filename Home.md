@@ -9,7 +9,13 @@
 > 设置全局代理或墙外可忽略上述代理设置
 ### 3. 把软件拉到和电影的同一目录  
 
-### 4. 影片命名规则：
+### 4. 运行软件等待完成
+> * Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
+> * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
+
+###  5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
+
+##  影片命名规则：
 * 普通影片：`ipx-xxx.mp4`
 * DMM/FANZA：`kawd00969.mp4`
 * FC2：`FC2-xxxxx.mp4`
@@ -28,12 +34,6 @@
 * `xxx-xxxCH-CD2.mp4` ch后可加CDn
 * `xxx-xxx-Cd3-C.mp4` CDn后可加-C
 * `xxx-xxx-C-cD4.mp4` cD1 Cd1 cd1 CD1 最终生成.nfo时统一为大写CD1
-
-### 5. 运行软件等待完成
-> * Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
-> * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
-
-###  6. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
 
 ------
 * emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
