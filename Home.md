@@ -33,7 +33,6 @@
 * `xxx-xxxch.mp4` `ipx-xxx-C.mp4` 硬字幕命名
 * `xxx-xxxCH-CD2.mp4` ch后可加CDn
 * `xxx-xxx-Cd3-C.mp4` CDn后可加-C
-* `xxx-xxx-C-cD4.mp4` cD1 Cd1 cd1 CD1 最终生成.nfo时统一为大写CD1
 
 ------
 * emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
