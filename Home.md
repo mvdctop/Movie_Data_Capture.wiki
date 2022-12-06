@@ -1,18 +1,18 @@
 ## **严禁**在墙内的社交平台宣传此项目
 
 # 快速开始
-### 1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
+#### 1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
 
-### 2. [**代理设置**](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E8%AF%A6%E7%BB%86%E6%96%87%E6%A1%A3#%E7%BD%91%E7%BB%9C%E8%AE%BE%E7%BD%AE)(墙内用户)
+#### 2. [**代理设置**](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E8%AF%A6%E7%BB%86%E6%96%87%E6%A1%A3#%E7%BD%91%E7%BB%9C%E8%AE%BE%E7%BD%AE)(墙内用户)
 
 > 设置全局代理或墙外可忽略上述代理设置
-### 3. 把软件拉到和电影的同一目录  
+#### 3. 把软件拉到和电影的同一目录  
 
-### 4. 运行软件等待完成
+#### 4. 运行软件等待完成
 > * Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
 > * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
 
-###  5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
+####  5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
 
 
 #  影片命名规则：
