@@ -1,5 +1,4 @@
-# **严禁**在墙内的社交平台宣传此项目
-
+## **严禁**在墙内的社交平台宣传此项目
 
 # 快速开始
 ### 1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
@@ -14,6 +13,7 @@
 > * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
 
 ###  5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
+
 
 #  影片命名规则：
 * 普通影片：`ipx-xxx.mp4`
