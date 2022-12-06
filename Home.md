@@ -16,12 +16,12 @@
 
 
 #  影片命名规则：
-* 普通影片：`ipx-xxx.mp4`
-* DMM/FANZA：`kawd00969.mp4`
-* FC2：`FC2-xxxxx.mp4`
-* DLsite：`VJxxxxxx.mp4` `RJxxxxxx.mp4`  
-* Getchu (BETA): `GETCHU-XXXXXX.mp4` `itemxxxxxxx.mp4`
-* Gcolle：`gcolle-xxxxxx.mp4`
+* 普通影片 ：`ipx-xxx.mp4`
+* DMM/FANZA ：`kawd00969.mp4`
+* FC2 ：`FC2-xxxxx.mp4`
+* DLsite ：`VJxxxxxx.mp4` `RJxxxxxx.mp4`  
+* Getchu : `GETCHU-XXXXXX.mp4` `itemxxxxxxx.mp4`
+* Gcolle ：`gcolle-xxxxxx.mp4`
 
 * 动漫番剧 及 其他日语文件名 (BETA)：`[xx字幕组][xxx]xxxxxxx[xxx][x264].mp4` `xxxxxxxxx.mp4`
 * 分集：`ipx-xxx-CD1.mp4 ipx-xxx-CD2.mp4`
