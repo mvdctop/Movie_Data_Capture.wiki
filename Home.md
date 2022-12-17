@@ -36,7 +36,8 @@
 * `xxx-xxxCH-CD2.mp4` ch后可加CDn
 * `xxx-xxx-Cd3-C.mp4` CDn后可加-C
 
-# [更多详细教程](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E8%AF%A6%E7%BB%86%E6%96%87%E6%A1%A3)
+# [配置文件](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
+# [错误处理 & 其他教程](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E9%94%99%E8%AF%AF%E5%A4%84%E7%90%86-&-%E5%85%B6%E4%BB%96%E6%95%99%E7%A8%8B)
 ------
 # 交流群
 捐助满50RMB或者7USD，凭支付截图发送到下面联系方式后邀入
