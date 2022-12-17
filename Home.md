@@ -63,4 +63,3 @@ If the program helps you, I hope you sponsor me, Thanks!
 ### 联系方式：
 * yoshiko2.dev@gmail.com
 * [Telegram](https://t.me/yoshiko2_dev)
-# Windows最低系统要求：Windows8
