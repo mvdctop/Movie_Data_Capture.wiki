@@ -186,3 +186,11 @@ pip install -r requirements.txt
 python Movie_Data_Capture.py
 ```
 你可以移动源码到合适位置使用。
+
+# 测试结果
+测试结果来自@lededev：
+> i9 12900K GeForce RTX 3080TI硬件环境下处理2468部影片，cnn方式用时2分37秒。  
+
+命令行：`mdc.exe -Nm3 -Cf:l=cnn -p j:/jav -o J:/log -d0`
+用cnn人脸检测算法处理4617部影片，用时4分51秒，性能瓶颈可能在机械硬盘的读写。
+![c](https://user-images.githubusercontent.com/30518126/163758981-2a414040-6272-4765-95e3-07ce0de9d804.png)
