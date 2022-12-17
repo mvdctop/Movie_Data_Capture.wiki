@@ -40,7 +40,7 @@
 
 # [详细教程](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E8%AF%A6%E7%BB%86%E6%96%87%E6%A1%A3#%E7%BD%91%E7%BB%9C%E8%AE%BE%E7%BD%AE)
 
-## 交流群
+# 交流群
 捐助满50RMB或者7USD，凭支付截图发送到下面联系方式后邀入
 
 ## Donate / 投喂
@@ -51,7 +51,7 @@ If the program helps you, I hope you sponsor me, Thanks!
 * 欢迎投喂  投喂就是更新的力量，学业百忙中抽空维护项目
 ### 本人是学生，上学生活费高昂，希望得到各界人士赞助支持
 
-[![donate.png](https://i.postimg.cc/qBmD1v9p/donate.png)](https://postimg.cc/67vFKrsY)
+[![donate.png](https://i.postimg.cc/hGyn9s2W/donate.png)](https://postimg.cc/67vFKrsY)
 
 ✅ **相关技术支持**：远程运维，部署，疑难杂症解决
 ✅ 本项目定制化  
