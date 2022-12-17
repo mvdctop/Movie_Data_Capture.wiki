@@ -13,6 +13,8 @@
 > * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
 
 ####  5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
+emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
+PLEX要安装插件：XBMC nfo Movies Importer
 
 
 #  影片命名规则：
@@ -33,10 +35,6 @@
 * `xxx-xxxch.mp4` `ipx-xxx-C.mp4` 硬字幕命名
 * `xxx-xxxCH-CD2.mp4` ch后可加CDn
 * `xxx-xxx-Cd3-C.mp4` CDn后可加-C
-
-------
-* emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
-* PLEX要安装插件：XBMC nfo Movies Importer
 
 ### [详细教程](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E8%AF%A6%E7%BB%86%E6%96%87%E6%A1%A3#%E7%BD%91%E7%BB%9C%E8%AE%BE%E7%BD%AE)
 ------
