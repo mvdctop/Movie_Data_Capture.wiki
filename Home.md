@@ -13,8 +13,8 @@
 > * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
 
 ####  5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
-emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
-PLEX要安装插件：XBMC nfo Movies Importer
+> * emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
+> * PLEX要安装插件：XBMC nfo Movies Importer
 
 
 #  影片命名规则：
