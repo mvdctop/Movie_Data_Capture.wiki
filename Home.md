@@ -18,6 +18,7 @@
 
 
 #  影片命名规则：
+### 无需判断大小写
 * 普通影片 ：`ipx-xxx.mp4`
 * DMM/FANZA ：`test00114.mp4`
 * FC2 ：`FC2-xxxxx.mp4`
