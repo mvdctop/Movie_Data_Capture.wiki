@@ -19,7 +19,7 @@
 
 #  影片命名规则：
 * 普通影片 ：`ipx-xxx.mp4`
-* DMM/FANZA ：`kawd00969.mp4`
+* DMM/FANZA ：`test00114.mp4`
 * FC2 ：`FC2-xxxxx.mp4`
 * DLsite ：`VJxxxxxx.mp4` `RJxxxxxx.mp4`  
 * Getchu : `GETCHU-XXXXXX.mp4` `itemxxxxxxx.mp4`
