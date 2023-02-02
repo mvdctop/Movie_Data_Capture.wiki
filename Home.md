@@ -25,17 +25,16 @@
 * DLsite ：`VJxxxxxx.mp4` `RJxxxxxx.mp4`  
 * Getchu : `GETCHU-XXXXXX.mp4` `itemxxxxxxx.mp4`
 * Gcolle ：`gcolle-xxxxxx.mp4`
-
 * 动漫番剧 及 其他日语文件名 (BETA)：`[xx字幕组][xxx]xxxxxxx[xxx][x264].mp4` `xxxxxxxxx.mp4`
-* 分集：`ipx-xxx-CD1.mp4 ipx-xxx-CD2.mp4`
+
+### 命名后缀（用于标签化管理）
 * 流出：`ipx-xxx-流出.mp4`
 * 无码破解：`ipx-xxx-hack.mp4`
 * 4K: `ipx-xxx-4k.mp4`
+* 字幕：`xxx-xxxch.mp4` `ipx-xxx-C.mp4`
+组合实例：
+* 字幕和4K：`xxx-xxx-c-4k.mp4`
 
-硬字幕实例和与-CDn的各种组合：
-* `xxx-xxxch.mp4` `ipx-xxx-C.mp4` 硬字幕命名
-* `xxx-xxxCH-CD2.mp4` ch后可加CDn
-* `xxx-xxx-Cd3-C.mp4` CDn后可加-C
 
 # 更多
 * [配置文件](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
