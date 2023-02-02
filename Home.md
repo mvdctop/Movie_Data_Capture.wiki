@@ -30,6 +30,7 @@
 * 分集：`ipx-xxx-CD1.mp4 ipx-xxx-CD2.mp4`
 * 流出：`ipx-xxx-流出.mp4`
 * 无码破解：`ipx-xxx-hack.mp4`
+* 4K: `ipx-xxx-4k.mp4`
 
 硬字幕实例和与-CDn的各种组合：
 * `xxx-xxxch.mp4` `ipx-xxx-C.mp4` 硬字幕命名
