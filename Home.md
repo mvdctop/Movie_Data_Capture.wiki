@@ -3,7 +3,7 @@
 # 快速开始
 #### 1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)或者源码运行(高级用户/开发者)<br>
 
-#### 2. [**代理设置**](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E8%AF%A6%E7%BB%86%E6%96%87%E6%A1%A3#%E7%BD%91%E7%BB%9C%E8%AE%BE%E7%BD%AE)
+#### 2. [**代理设置**](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6#%E7%BD%91%E7%BB%9C%E8%AE%BE%E7%BD%AE)
 
 > 设置全局代理或墙外可忽略上述代理设置
 #### 3. 把程序放置到和电影的同一目录下  
