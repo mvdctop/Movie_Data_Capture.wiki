@@ -41,7 +41,7 @@
 * [错误处理 & 其他教程](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E9%94%99%E8%AF%AF%E5%A4%84%E7%90%86-&-%E5%85%B6%E4%BB%96%E6%95%99%E7%A8%8B)
 ------
 # 交流群
-捐助满50RMB或者7USD，凭支付截图发送到下面联系方式后邀入
+捐助满100RMB或者14USD，凭支付截图发送到下面联系方式后邀入
 
 ## Donate / 投喂
 If the program helps you, I hope you sponsor me, Thanks!
