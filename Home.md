@@ -1,7 +1,7 @@
 ## **严禁**在墙内的社交平台宣传此项目
 
 # 快速开始
-#### 1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)压缩包，解压出两个文件，放置与影片同一文件夹内<br>## 
+#### 1. 下载[可执行程序](https://github.com/yoshiko2/Movie_Data_Capture/releases/latest)压缩包，解压出两个文件，放置与影片同一文件夹内<br>
 
 #### 2. [**代理设置**](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6#%E7%BD%91%E7%BB%9C%E8%AE%BE%E7%BD%AE)
 
