@@ -11,7 +11,10 @@
 #### For other language users, You can modify `target_language` and set `switch` to 1 in `[translate]` of `config.ini`
 
 #### 4. 运行等待
-> * Windows用户如要在```cmd,powershell,windows-terminal```中运行，请```cd /d```到程序所在目录再运行<br>
+> * 非DIY NAS请勿直接在物理系统中运行  
+请在PC或虚拟机上的Windows/Linux上挂载共享为磁盘后运行Windows/Linux版  
+> * Windows用户如要在```cmd,powershell,windows-terminal```中运行  
+请```cd /d```到程序所在目录再运行<br>
 > * Linux / MacOS / BSD 用户在终端中运行，请```cd```到程序所在目录再运行<br>
 
 ####  5. 可在 Kodi, Emby, Jellyfin, Plex 中导入输出文件夹<br>
