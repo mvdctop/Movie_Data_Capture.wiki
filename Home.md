@@ -22,7 +22,7 @@
 > * PLEX要安装插件：XBMC nfo Movies Importer
 
 # 快 速 技 术 支 持
-捐款起始金额为99元人民币或14美元，发送支付截图至[作者Telegram](https://t.me/yoshiko2_dev)或者邮箱`yoshiko2.dev@gmail.com`，将提供一对一的疑难杂症解决服务，搞定为止
+捐款起始金额为50元人民币或7美元，发送支付截图至[作者Telegram](https://t.me/yoshiko2_dev)或者邮箱`yoshiko2.dev@gmail.com`，将提供一对一的疑难杂症解决服务，搞定为止
 
 #  影片命名规则：
 ### 无需判断大小写
