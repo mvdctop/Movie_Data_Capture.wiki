@@ -22,7 +22,7 @@
 > * PLEX要安装插件：XBMC nfo Movies Importer
 
 # 快 速 技 术 支 持
-捐款起始金额为50元人民币或7美元，发送支付截图至[作者Telegram](https://t.me/yoshiko2_dev)或者邮箱`yoshiko2.dev@gmail.com`，将提供一对一的疑难杂症解决服务，搞定为止
+捐款起始金额为99元人民币或14美元，发送支付截图至[作者Telegram](https://t.me/yoshiko2_dev)或者邮箱`yoshiko2.dev@gmail.com`，将提供一对一的疑难杂症解决服务，搞定为止
 
 #  影片命名规则：
 ### 无需判断大小写
@@ -48,7 +48,7 @@
 * [错误处理 & 其他教程](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E9%94%99%E8%AF%AF%E5%A4%84%E7%90%86-&-%E5%85%B6%E4%BB%96%E6%95%99%E7%A8%8B)
 ------
 # 交流群
-捐助满100RMB或者14USD，凭支付截图发送到下面联系方式后邀入
+捐助满99RMB或者14USD，凭支付截图发送到下面联系方式后邀入
 
 ## Donate / 投喂
 If the program helps you, I hope you sponsor me, Thanks!
