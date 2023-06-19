@@ -58,7 +58,7 @@ If the program helps you, I hope you sponsor me, Thanks!
 * 欢迎投喂  投喂就是更新的力量，学业百忙中抽空维护项目
 ### 本人是学生，上学生活费高昂，希望得到各界人士赞助支持
 
-[![image.jpg](https://i.postimg.cc/8zT2J1Ln/image.jpg)](https://postimg.cc/QHn4vZ4p)
+[![image.jpg](https://i.postimg.cc/Xvt3yRjG/image.jpg)](https://postimg.cc/LqkGc0Z2)
 
 ✅ **相关技术支持**：远程运维，部署，疑难杂症解决
 ✅ 本项目定制化  
