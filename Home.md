@@ -60,12 +60,12 @@ If the program helps you, I hope you sponsor me, Thanks!
 
 [![donate.jpg](https://i.postimg.cc/vZVSVrnZ/donate.jpg)](https://postimg.cc/jDRXVJvp)
 
-✅ **相关技术支持**：远程运维，部署，疑难杂症解决
+✅ **相关技术支持**：远程运维，部署，疑难杂症解决  
 ✅ 本项目定制化  
 ✅ 程序外包，定制   
-✅ 虚拟化，存储(NAS)，网络 等相关解决方案
-✅ 对于新功能和新特性需求，均可通过以上方式沟通付费定制（支持众筹）
-✅ For new functions and features, you can communicate and pay for customization in the above way
+✅ 虚拟化，存储(NAS)，网络 等相关解决方案  
+✅ 对于新功能和新特性需求，均可通过以上方式沟通付费定制（支持众筹）  
+✅ For new functions and features, you can communicate and pay for customization in the above way  
 
 ### 联系方式：
 * yoshiko2.dev@gmail.com
