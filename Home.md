@@ -21,11 +21,6 @@
 > * emby/jellyfin头像上传可使用[gfriends](https://github.com/xinxin8816/gfriends)
 > * PLEX要安装插件：XBMC nfo Movies Importer
 
-# 快 速 技 术 支 持
-捐款起始金额为99元人民币或14美元，发送支付截图至[作者Telegram](https://t.me/yoshiko2_dev)或者邮箱`yoshiko2.dev@gmail.com`，将提供一对一的疑难杂症解决服务，搞定为止
-
-
-
 
 # 更多
 * [配置文件](https://github.com/yoshiko2/Movie_Data_Capture/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
