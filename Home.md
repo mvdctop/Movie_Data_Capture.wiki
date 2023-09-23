@@ -24,23 +24,7 @@
 # 快 速 技 术 支 持
 捐款起始金额为99元人民币或14美元，发送支付截图至[作者Telegram](https://t.me/yoshiko2_dev)或者邮箱`yoshiko2.dev@gmail.com`，将提供一对一的疑难杂症解决服务，搞定为止
 
-#  影片命名规则：
-### 无需判断大小写
-* 普通影片 ：`ipx-xxx.mp4`
-* DMM/FANZA ：`test00114.mp4`
-* FC2 ：`FC2-xxxxx.mp4`
-* DLsite ：`VJxxxxxx.mp4` `RJxxxxxx.mp4`  
-* Getchu : `GETCHU-XXXXXX.mp4` `itemxxxxxxx.mp4`
-* Gcolle ：`gcolle-xxxxxx.mp4`
-* 动漫番剧 及 其他日语文件名 (BETA)：`[xx字幕组][xxx]xxxxxxx[xxx][x264].mp4` `xxxxxxxxx.mp4`
 
-### 命名后缀（用于标签化管理）
-* 流出：`ipx-xxx-流出.mp4`
-* 无码破解：`ipx-xxx-hack.mp4`
-* 4K: `ipx-xxx-4k.mp4`
-* 字幕：`xxx-xxxch.mp4` `ipx-xxx-C.mp4`
-组合实例：
-* 字幕和4K：`xxx-xxx-c-4k.mp4`
 
 
 # 更多
